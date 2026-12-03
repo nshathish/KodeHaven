@@ -1,0 +1,77 @@
+---
+interface Props {
+  id: string;
+  url: string;
+  group: string;
+  category: string;
+  title: string;
+  snippet: string;
+  image?: string | null;
+  tags?: string[];
+  addedAt: string;
+}
+
+const { id, url, group, category, title, snippet, image, tags = [], addedAt } = Astro.props;
+
+const hasImage = Boolean(image && String(image).trim());
+const letter = (group || category || 'P').trim().charAt(0).toUpperCase();
+const searchText = [title, snippet, group, category, ...tags].join(' ').toLowerCase();
+
+const addedDate = new Date(addedAt);
+const addedLabel = Number.isNaN(addedDate.getTime())
+  ? addedAt
+  : addedDate.toLocaleDateString('en-GB', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      timeZone: 'Europe/London',
+    });
+---
+
+<article
+  class="card"
+  data-id={id}
+  data-category={category}
+  data-tags={tags.join(',')}
+  data-search={searchText}
+>
+  <div class:list={['card__media', { 'card__media--empty': !hasImage }]}>
+    {hasImage && (
+      <img
+        src={image}
+        alt=""
+        loading="lazy"
+        referrerpolicy="no-referrer"
+        onerror="const media = this.closest('.card__media'); this.remove(); if (media) media.classList.add('card__media--empty');"
+      />
+    )}
+    <div class="card__fallback">
+      <div class="card__fallback-letter">{letter}</div>
+      <span>{group}</span>
+    </div>
+  </div>
+  <div class="card__body">
+    <div class="card__group">
+      <span class="card__avatar">{letter}</span>
+      <span>{group}</span>
+    </div>
+    <h2 class="card__title">{title}</h2>
+    {snippet && <p class="card__snippet">{snippet}</p>}
+    {tags.length > 0 && (
+      <div class="card__tags">
+        {tags.map((tag) => (
+          <span class="card-tag">#{tag}</span>
+        ))}
+      </div>
+    )}
+    <div class="card__footer">
+      <time class="card__date" datetime={addedAt}>Added {addedLabel}</time>
+      <a class="open-post" href={url} target="_blank" rel="noopener noreferrer">
+        Open post
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+          <path fill="currentColor" d="M3.5 2h6.5v6.5h-1.3V4.2L3.15 9.25l-.9-.9L7.8 3.3H3.5V2z"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+</article>

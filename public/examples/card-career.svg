@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Example Career cover">
+  <defs>
+    <linearGradient id="g" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16353f"/>
+      <stop offset="50%" stop-color="#1b2744"/>
+      <stop offset="100%" stop-color="#3a1d5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#g)"/>
+  <circle cx="200" cy="90" r="160" fill="#39c7ff" opacity="0.2"/>
+  <circle cx="800" cy="460" r="190" fill="#ce3df3" opacity="0.18"/>
+  <rect x="620" y="150" width="240" height="16" rx="8" fill="#ffffff" opacity="0.18"/>
+  <rect x="680" y="184" width="180" height="16" rx="8" fill="#ffffff" opacity="0.12"/>
+  <circle cx="200" cy="300" r="70" fill="#39c7ff" opacity="0.3"/>
+  <circle cx="310" cy="300" r="70" fill="#ce3df3" opacity="0.28"/>
+  <circle cx="255" cy="390" r="70" fill="#ffffff" opacity="0.12"/>
+  <text x="620" y="120" fill="#f5f7fb" font-family="Segoe UI, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start">Career</text>
+</svg>

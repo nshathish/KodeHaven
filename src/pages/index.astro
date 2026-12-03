@@ -1,0 +1,130 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Card from '../components/Card.astro';
+import posts from '../data/posts.json';
+
+const allPosts = [...posts].sort((a, b) => {
+  const ta = Date.parse(a.addedAt) || 0;
+  const tb = Date.parse(b.addedAt) || 0;
+  return tb - ta;
+});
+
+const categoryCounts = new Map();
+const tagCounts = new Map();
+
+for (const post of allPosts) {
+  const category = post.category || 'Uncategorised';
+  categoryCounts.set(category, (categoryCounts.get(category) || 0) + 1);
+  for (const tag of post.tags || []) {
+    const name = String(tag).trim();
+    if (!name) continue;
+    tagCounts.set(name, (tagCounts.get(name) || 0) + 1);
+  }
+}
+
+const categories = [...categoryCounts.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+---
+
+<Layout title="Kode Haven">
+  <label class="search" slot="header-extra">
+    <span class="visually-hidden">Search posts</span>
+    <svg class="search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.7"></circle>
+      <path d="M12.8 12.8 17 17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+    </svg>
+    <input
+      class="search__input"
+      id="search"
+      type="search"
+      placeholder="Search titles, groups, tags…"
+      autocomplete="off"
+    />
+  </label>
+
+  <section class="hero">
+    <h1>Worth a read</h1>
+    <p>
+      Saved Facebook group posts, grouped like a daily.dev board. Add links to <code>src/data/posts.json</code> or use the add-post script.
+    </p>
+  </section>
+
+  <div class="toolbar">
+    <div class="tabs" role="tablist" aria-label="Filter by category">
+      <button class="tab is-active" type="button" data-category="all" aria-pressed="true">
+        All <span class="count">{allPosts.length}</span>
+      </button>
+      {categories.map(([name, count]) => (
+        <button class="tab" type="button" data-category={name} aria-pressed="false">
+          {name} <span class="count">{count}</span>
+        </button>
+      ))}
+    </div>
+
+  </div>
+
+  <div class="layout">
+  <aside class="sidebar" aria-label="Filter by tag">
+    <div class="sidebar__head">
+      <h2 class="sidebar__title">Tags</h2>
+      <button class="sidebar__clear" type="button" id="clear-tags" hidden>Clear</button>
+    </div>
+    <input class="sidebar__filter" id="tag-filter" type="search" placeholder="Filter tags…" autocomplete="off" />
+    <ul class="tag-list">
+      {tags.map(([name, count]) => (
+        <li>
+          <button class="chip tag-item" type="button" data-tag={name} aria-pressed="false">
+            <span class="tag-item__name">#{name}</span> <span class="count">{count}</span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  </aside>
+  <div class="main">
+  <section class="grid" id="feed" aria-live="polite">
+    {allPosts.map((post) => (
+      <Card
+        id={post.id}
+        url={post.url}
+        group={post.group}
+        category={post.category}
+        title={post.title}
+        snippet={post.snippet}
+        image={post.image}
+        tags={post.tags}
+        addedAt={post.addedAt}
+      />
+    ))}
+  </section>
+
+  <div class="empty" id="empty">
+    <h2>No posts match</h2>
+    <p>Try another search, category, or tag.</p>
+  </div>
+  </div>
+  </div>
+</Layout>
+
+<script>
+  import { initFeed } from '../scripts/feed.js';
+  initFeed();
+</script>
+
+<style>
+  code {
+    font-size: 0.88em;
+    color: #efb0ff;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>
