@@ -1882,5 +1882,115 @@
       "ntfy"
     ],
     "addedAt": "2026-12-03T12:39:21.091Z"
+  },
+  {
+    "id": "post-9ef9899c",
+    "url": "https://www.freecodecamp.org/news/use-arduinos-for-computer-vision/",
+    "group": "freeCodeCamp",
+    "category": "LLMs & ML",
+    "title": "Use Arduinos for Computer Vision",
+    "snippet": "We just published a new course on the freeCodeCamp.org YouTube channel that mixes computer vision, deep learning, and Arduino into some really fun projects. In this course, you’ll build two hands-on applications using MediaPipe and OpenCV. The first ...",
+    "image": "https://cdn.hashnode.com/res/hashnode/image/upload/v1756258472163/30bdd66e-4458-4c70-b596-20685e993d37.png",
+    "tags": [
+      "computer-vision",
+      "arduino",
+      "iot",
+      "ml"
+    ],
+    "addedAt": "2026-12-03T14:54:16.080Z"
+  },
+  {
+    "id": "post-32a1622e",
+    "url": "https://codewithmukesh.com/blog/hybridcache-in-aspnet-core/",
+    "group": "codewithmukesh",
+    "category": ".NET",
+    "title": "HybridCache in ASP.NET Core .NET 10 - Complete Guide",
+    "snippet": "Master HybridCache in ASP.NET Core .NET 10: BenchmarkDotNet results, stampede protection, tag-based invalidation, Redis L2 setup, and migration from older caches.",
+    "image": "https://codewithmukesh.com/_astro/cover.BhWyHWIj_Z19GOz0.webp",
+    "tags": [
+      "dotnet",
+      "aspnet-core",
+      "caching"
+    ],
+    "addedAt": "2026-12-03T14:56:11.129Z"
+  },
+  {
+    "id": "post-30745f9b",
+    "url": "https://www.kdnuggets.com/5-github-repositories-to-learn-quantum-machine-learning",
+    "group": "KDnuggets",
+    "category": "LLMs & ML",
+    "title": "5 GitHub Repositories to Learn Quantum Machine Learning",
+    "snippet": "If you want to learn quantum machine learning in 2025, these five GitHub repositories can get you started in hours, not months.",
+    "image": "https://www.kdnuggets.com/wp-content/uploads/5-GitHub-Repositories-to-Learn-Quantum-Machine-Learning.png",
+    "tags": [
+      "quantum",
+      "ml",
+      "github"
+    ],
+    "addedAt": "2026-12-03T14:56:14.224Z"
+  },
+  {
+    "id": "post-c0299cae",
+    "url": "https://www.cnx-software.com/2026/04/04/velxio-open-source-self-hosted-arduino-raspberry-pi-and-esp32-simulator/",
+    "group": "CNX Software",
+    "category": "Career & Learning",
+    "title": "Velxio: open-source self-hosted Arduino, Raspberry Pi and ESP32 simulator",
+    "snippet": "Velxio is an open-source, self-hosted simulator for Arduino, ESP32, and Raspberry Pi boards that works directly in your web browser. You can drag-and-drop",
+    "image": "https://www.cnx-software.com/wp-content/uploads/2026/04/Velxio-multi-board-simulator.webp",
+    "tags": [
+      "arduino",
+      "iot",
+      "open-source",
+      "self-hosted"
+    ],
+    "addedAt": "2026-12-03T14:56:14.765Z"
+  },
+  {
+    "id": "post-d4da1090",
+    "url": "https://www.freecodecamp.org/news/learn-kubernetes-and-eks-for-deployment/",
+    "group": "freeCodeCamp",
+    "category": "DevOps & Cloud",
+    "title": "Learn Kubernetes and EKS for Deployment",
+    "snippet": "Kubernetes has become the de facto standard for container orchestration, allowing developers to efficiently deploy, manage, and scale applications. But deploying Kubernetes clusters in the cloud can be complex. That’s where Amazon Elastic Kubernetes ...",
+    "image": "https://cdn.hashnode.com/res/hashnode/image/upload/v1740063597212/95295b26-4334-4875-ba73-c71218c47b67.png",
+    "tags": [
+      "kubernetes",
+      "aws",
+      "eks"
+    ],
+    "addedAt": "2026-12-03T14:56:15.451Z"
+  },
+  {
+    "id": "post-87af5451",
+    "url": "https://www.frankysnotes.com/2026/03/adding-keycloak-authentication-to.html",
+    "group": "Franky's Notes",
+    "category": ".NET",
+    "title": "Adding Keycloak Authentication to an Existing .NET Aspire Application",
+    "snippet": "By the end of this post, you'll have a working login/logout flow backed by Keycloak, running locally via Aspire and deployable via Docker Compose.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTUeYUxcf0fczEpY7f-qKXI6G3-tg6eM_-La9DiTLwx0tK0nCMT_HzXAOXgdcAlQ0zOxAMyqM6C4Ppuy3EuAKsh4e1cUctkHX0OlzqfNjz9SbC4I9QvXV8_5TkrGmF0aEEkdAu6507rV612Ufvyq41YHrdoZjscSTBIc_xGtUO_7I9kmN6EkOC-DdvNw0/w1200-h630-p-k-no-nu/keycloak_secret.png",
+    "tags": [
+      "dotnet",
+      "aspire",
+      "keycloak",
+      "auth"
+    ],
+    "addedAt": "2026-12-03T14:56:23.559Z"
+  },
+  {
+    "id": "post-3e2e8f0d",
+    "url": "/blog/google-kaggle-5-day-ai-agents-course",
+    "group": "Kode Haven",
+    "category": "AI Agents",
+    "title": "Google's 5-Day Intensive AI Agents Course",
+    "snippet": "Google wrapped its latest 5-day intensive Kaggle course on AI agents with more than ten code samples, five whitepapers, and hands-on projects covering architecture, MCP tools, memory, quality, and production on Vertex AI.",
+    "image": "/images/kaggle-ai-agents-course.webp",
+    "tags": [
+      "ai-agents",
+      "mcp",
+      "kaggle",
+      "google",
+      "a2a"
+    ],
+    "addedAt": "2026-12-03T15:13:46.015Z"
   }
 ]

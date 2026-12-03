@@ -16,6 +16,7 @@ const { id, url, group, category, title, snippet, image, tags = [], addedAt } = 
 const hasImage = Boolean(image && String(image).trim());
 const letter = (group || category || 'P').trim().charAt(0).toUpperCase();
 const searchText = [title, snippet, group, category, ...tags].join(' ').toLowerCase();
+const isLocal = url.startsWith('/') && !url.startsWith('//');
 
 const addedDate = new Date(addedAt);
 const addedLabel = Number.isNaN(addedDate.getTime())
@@ -55,7 +56,13 @@ const addedLabel = Number.isNaN(addedDate.getTime())
       <span class="card__avatar">{letter}</span>
       <span>{group}</span>
     </div>
-    <h2 class="card__title">{title}</h2>
+    <h2 class="card__title">
+      {isLocal ? (
+        <a href={url}>{title}</a>
+      ) : (
+        <a href={url} target="_blank" rel="noopener noreferrer">{title}</a>
+      )}
+    </h2>
     {snippet && <p class="card__snippet">{snippet}</p>}
     {tags.length > 0 && (
       <div class="card__tags">
@@ -66,12 +73,16 @@ const addedLabel = Number.isNaN(addedDate.getTime())
     )}
     <div class="card__footer">
       <time class="card__date" datetime={addedAt}>Added {addedLabel}</time>
-      <a class="open-post" href={url} target="_blank" rel="noopener noreferrer">
-        Open post
-        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
-          <path fill="currentColor" d="M3.5 2h6.5v6.5h-1.3V4.2L3.15 9.25l-.9-.9L7.8 3.3H3.5V2z"></path>
-        </svg>
-      </a>
+      {isLocal ? (
+        <a class="open-post" href={url}>Read post</a>
+      ) : (
+        <a class="open-post" href={url} target="_blank" rel="noopener noreferrer">
+          Open post
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+            <path fill="currentColor" d="M3.5 2h6.5v6.5h-1.3V4.2L3.15 9.25l-.9-.9L7.8 3.3H3.5V2z"></path>
+          </svg>
+        </a>
+      )}
     </div>
   </div>
 </article>

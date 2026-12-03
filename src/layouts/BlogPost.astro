@@ -1,0 +1,95 @@
+---
+import Layout from './Layout.astro';
+
+interface Frontmatter {
+  title: string;
+  description?: string;
+  pubDate?: string;
+  hero?: string;
+  heroAlt?: string;
+  category?: string;
+  tags?: string[];
+}
+
+const props = Astro.props as {
+  frontmatter?: Frontmatter;
+  headings?: unknown;
+  file?: string;
+  url?: string;
+  title?: string;
+  description?: string;
+  pubDate?: string;
+  hero?: string;
+  heroAlt?: string;
+  category?: string;
+  tags?: string[];
+};
+
+const fm: Frontmatter = props.frontmatter ?? {
+  title: props.title ?? 'Kode Haven',
+  description: props.description,
+  pubDate: props.pubDate,
+  hero: props.hero,
+  heroAlt: props.heroAlt,
+  category: props.category,
+  tags: props.tags,
+};
+
+const title = fm.title;
+const description = fm.description ?? 'A Kode Haven article.';
+const hero = fm.hero;
+const heroAlt = fm.heroAlt ?? '';
+const category = fm.category;
+const tags = fm.tags ?? [];
+
+const pub = fm.pubDate ? new Date(fm.pubDate) : null;
+const dateLabel =
+  pub && !Number.isNaN(pub.getTime())
+    ? pub.toLocaleDateString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        timeZone: 'Europe/London',
+      })
+    : null;
+const dateTime = pub && !Number.isNaN(pub.getTime()) ? pub.toISOString() : fm.pubDate;
+---
+
+<Layout title={`${title} · Kode Haven`} description={description}>
+  <article class="article">
+    <p class="article__back">
+      <a href="/">← Back to the feed</a>
+    </p>
+    {category && <p class="article__kicker">{category}</p>}
+    <h1 class="article__title">{title}</h1>
+    <div class="article__meta">
+      {dateLabel && dateTime && <time datetime={dateTime}>{dateLabel}</time>}
+      {dateLabel && tags.length > 0 && <span aria-hidden="true">·</span>}
+      {tags.length > 0 && (
+        <ul class="article__tags">
+          {tags.map((tag) => (
+            <li>#{tag}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+    {hero && (
+      <figure class="article__hero">
+        <img src={hero} alt={heroAlt} />
+      </figure>
+    )}
+    <div class="article__body">
+      <slot />
+    </div>
+  </article>
+</Layout>
+
+<script>
+  document.querySelectorAll('.article__body a[href^="http"]').forEach((anchor) => {
+    const link = anchor as HTMLAnchorElement;
+    if (link.hostname && link.hostname !== window.location.hostname) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
+  });
+</script>
