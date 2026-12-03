@@ -528,3 +528,149 @@ input {
 .tag-list { overflow: visible; padding-right: 0; }
 @media (max-width: 860px) { .sidebar { max-height: none; } }
 
+
+/* Blog article */
+.article {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+}
+
+.article__back {
+  margin: 0 0 1.35rem;
+}
+
+.article__back a {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.article__back a:hover {
+  color: #efb0ff;
+}
+
+.article__kicker {
+  margin: 0 0 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9de2ff;
+}
+
+.article__title {
+  margin: 0 0 0.7rem;
+  font-size: clamp(1.7rem, 3.4vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-weight: 750;
+}
+
+.article__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.7rem;
+  margin: 0 0 1.4rem;
+  color: var(--text-soft);
+  font-size: 0.88rem;
+}
+
+.article__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article__tags li {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: #2a303b;
+  border-radius: 999px;
+  padding: 0.15rem 0.5rem;
+}
+
+.article__hero {
+  margin: 0 0 1.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+}
+
+.article__hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #141820;
+}
+
+.article__body {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.article__body > :first-child {
+  margin-top: 0;
+}
+
+.article__body p,
+.article__body ul,
+.article__body ol {
+  margin: 0 0 1.15rem;
+}
+
+.article__body h2 {
+  margin: 2.1rem 0 0.7rem;
+  font-size: 1.28rem;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.article__body a {
+  color: #9de2ff;
+  text-decoration: underline;
+  text-decoration-color: rgba(57, 199, 255, 0.4);
+  text-underline-offset: 0.15em;
+}
+
+.article__body a:hover {
+  color: #efb0ff;
+  text-decoration-color: rgba(206, 61, 243, 0.55);
+}
+
+.article__body ul {
+  padding-left: 1.2rem;
+}
+
+.article__body li {
+  margin: 0 0 0.4rem;
+}
+
+.article__body li::marker {
+  color: var(--accent);
+}
+
+.article__body em {
+  color: #e8eefc;
+}
+
+.article__body strong {
+  font-weight: 700;
+}
+
+.card__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card__title a:hover {
+  color: #efb0ff;
+}
