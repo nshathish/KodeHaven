@@ -3,8 +3,8 @@ layout: ../../layouts/BlogPost.astro
 title: "Seven GitHub Repos for Turning Claude into a Team of Agents"
 description: "A Kode Haven guide to seven repositories for multi-agent Claude workflows, checked against GitHub and Anthropic's write-up of its orchestrator-worker research system."
 pubDate: 2026-12-04
-hero: /images/claude-multi-agent-repos.webp
-heroAlt: "Graphic listing GitHub repositories for building multi-agent Claude workflows, including Claude Code, cookbooks, skills, CrewAI, LangGraph and MCP servers."
+hero: /images/claude-multi-agent-hero.webp
+heroAlt: "Illustration of a lead agent handing tasks to four worker agents (code, docs, search, data) and merging their results into one output."
 category: AI Agents
 tags:
   - ai-agents
