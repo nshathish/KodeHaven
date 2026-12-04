@@ -2128,7 +2128,7 @@
         "category":  "AI Agents",
         "title":  "Seven GitHub Repos for Turning Claude into a Team of Agents",
         "snippet":  "Seven repositories for multi-agent Claude workflows — Claude Code, official cookbooks, skills, CrewAI, LangGraph and MCP servers — checked against GitHub and Anthropic\u0027s orchestrator-worker research write-up.",
-        "image":  "/images/claude-multi-agent-repos.webp",
+        "image":  "/images/claude-multi-agent-hero.webp",
         "tags":  [
                      "ai-agents",
                      "claude",
