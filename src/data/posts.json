@@ -2024,5 +2024,181 @@
                      "productivity"
                  ],
         "addedAt":  "2026-12-03T15:30:50.483Z"
+    },
+    {
+        "id":  "post-6fbdfc78",
+        "url":  "/blog/defender-for-cloud-labs-module-1",
+        "group":  "Kode Haven",
+        "category":  "Security",
+        "title":  "Microsoft Defender for Cloud Labs: Module 1 — Preparing the Environment",
+        "snippet":  "Module 1 of the official Microsoft Defender for Cloud labs sets up a trial subscription, deploys a representative Azure estate including AKS, and turns on Defender for Cloud so the later modules have something to inspect.",
+        "image":  "/images/defender-for-cloud-lab-architecture.webp",
+        "tags":  [
+                     "azure",
+                     "defender-for-cloud",
+                     "security",
+                     "cloud",
+                     "labs"
+                 ],
+        "addedAt":  "2026-12-03T16:01:22.977Z"
+    },
+    {
+        "id":  "post-d5a1dcd5",
+        "url":  "https://learn.microsoft.com/en-us/dotnet/core/extensions/options",
+        "group":  "Microsoft Learn",
+        "category":  ".NET",
+        "title":  "Options pattern - .NET",
+        "snippet":  "Learn the options pattern to represent groups of related settings in .NET apps. The options pattern uses classes to provide strongly-typed access to settings.",
+        "image":  "https://learn.microsoft.com/dotnet/media/dotnet-logo.png",
+        "tags":  [
+                     "dotnet",
+                     "configuration",
+                     "options-pattern",
+                     "dependency-injection"
+                 ],
+        "addedAt":  "2026-12-03T16:03:35.149Z"
+    },
+    {
+        "id":  "post-471ed098",
+        "url":  "https://ambesasql.com/",
+        "group":  "AmbesaSQL",
+        "category":  "Backend \u0026 Databases",
+        "title":  "AmbesaSQL: one SQL engine in your app, on a server and in the browser",
+        "snippet":  "One SQL engine inside your application, on a server and in the browser. Coming soon: sign up for early access.",
+        "image":  "https://ambesasql.com/assets/og-image.png",
+        "tags":  [
+                     "sql",
+                     "database",
+                     "embedded",
+                     "wasm"
+                 ],
+        "addedAt":  "2026-12-03T16:15:33.602Z"
+    },
+    {
+        "id":  "post-dc2a0283",
+        "url":  "https://javarevisited.substack.com/p/rate-limiting-explained-visually",
+        "group":  "Javarevisited",
+        "category":  "System Design",
+        "title":  "How Rate Limiting Actually Works: Token Bucket vs Leaky Bucket vs Sliding Window",
+        "snippet":  "Five algorithms, one question: how many requests did this caller really send, and when?",
+        "image":  "https://substackcdn.com/image/fetch/$s_!KC6b!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64573857-c77c-4c41-8ece-144dc5530015_1800x1001.jpeg",
+        "tags":  [
+                     "rate-limiting",
+                     "system-design",
+                     "algorithms"
+                 ],
+        "addedAt":  "2026-12-03T16:15:41.734Z"
+    },
+    {
+        "id":  "post-a9e41203",
+        "url":  "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "AI Agents for Beginners – From Architecture to a Working Sales \u0026 Lead Enrichment Agent",
+        "snippet":  "An AI agent is an LLM given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. This course builds one that researches each new sales lead.",
+        "image":  "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg",
+        "tags":  [
+                     "ai-agents",
+                     "llm",
+                     "python",
+                     "beginners"
+                 ],
+        "addedAt":  "2026-12-04T11:10:14.562Z"
+    },
+    {
+        "id":  "post-310cadfb",
+        "url":  "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
+        "group":  "freeCodeCamp",
+        "category":  "LLMs \u0026 ML",
+        "title":  "The Math Behind Using LoRA to Fine-Tune LLMs",
+        "snippet":  "If you\u0027ve been following LLMs, you\u0027ve likely come across fine-tuning. But what actually happens under the hood? This article walks through the math behind LoRA.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png",
+        "tags":  [
+                     "lora",
+                     "fine-tuning",
+                     "llm",
+                     "math"
+                 ],
+        "addedAt":  "2026-12-04T11:10:25.381Z"
+    },
+    {
+        "id":  "post-e0dc939e",
+        "url":  "/blog/seven-repos-for-claude-multi-agent-workflows",
+        "group":  "Kode Haven",
+        "category":  "AI Agents",
+        "title":  "Seven GitHub Repos for Turning Claude into a Team of Agents",
+        "snippet":  "Seven repositories for multi-agent Claude workflows — Claude Code, official cookbooks, skills, CrewAI, LangGraph and MCP servers — checked against GitHub and Anthropic\u0027s orchestrator-worker research write-up.",
+        "image":  "/images/claude-multi-agent-repos.webp",
+        "tags":  [
+                     "ai-agents",
+                     "claude",
+                     "anthropic",
+                     "mcp",
+                     "multi-agent"
+                 ],
+        "addedAt":  "2026-12-04T13:16:22.576Z"
+    },
+    {
+        "id":  "post-da07bb56",
+        "url":  "/blog/ten-google-repos-for-gemini-agents",
+        "group":  "Kode Haven",
+        "category":  "AI Agents",
+        "title":  "Ten Google Repos for Gemini Agents — What\u0027s Real and What Isn\u0027t",
+        "snippet":  "Ten widely shared Google and Gemini agent repositories, checked against GitHub and official Gemini 4 docs — with the department-replacing hype stripped out, and current repo names and model IDs.",
+        "image":  "/images/google-gemini-repo-loop.webp",
+        "tags":  [
+                     "ai-agents",
+                     "gemini",
+                     "google",
+                     "adk",
+                     "a2a"
+                 ],
+        "addedAt":  "2026-12-04T13:20:55.381Z"
+    },
+    {
+        "id":  "post-6b10b32e",
+        "url":  "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
+        "group":  "freeCodeCamp",
+        "category":  "Security",
+        "title":  "How Social Engineering Attacks Work and How to Defend Against Them",
+        "snippet":  "Developers spend a lot of time securing their code, but attackers often go after the people instead. How social engineering attacks target developers and how to defend against them.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png",
+        "tags":  [
+                     "security",
+                     "social-engineering",
+                     "phishing"
+                 ],
+        "addedAt":  "2026-12-04T13:23:30.995Z"
+    },
+    {
+        "id":  "post-3af3db07",
+        "url":  "https://csailmit.substack.com/p/rethinking-the-source-of-truth-for",
+        "group":  "MIT CSAIL",
+        "category":  "LLMs \u0026 ML",
+        "title":  "Rethinking the Source of Truth for Programming in the Intelligence Age",
+        "snippet":  "MIT professor Saman Amarasinghe says that AI-written software needs a new, durable source of truth beyond human-oriented code.",
+        "image":  "https://substackcdn.com/image/fetch/$s_!7k19!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7390af7-c309-4262-a56d-b4fb6910d4c0_1536x1024.png",
+        "tags":  [
+                     "ai-coding",
+                     "software-engineering",
+                     "mit"
+                 ],
+        "addedAt":  "2026-12-04T13:23:31.367Z"
+    },
+    {
+        "id":  "post-cd954bfc",
+        "url":  "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
+        "group":  "freeCodeCamp",
+        "category":  "DevOps \u0026 Cloud",
+        "title":  "How to Deploy Genkit Apps on Cloudflare Workers",
+        "snippet":  "Genkit is Google\u0027s open-source framework for AI apps, with structured output, tool calling, RAG and streaming. This guide shows how to deploy a Genkit app on Cloudflare Workers.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png",
+        "tags":  [
+                     "genkit",
+                     "cloudflare",
+                     "gemini",
+                     "serverless"
+                 ],
+        "addedAt":  "2026-12-04T13:23:31.735Z"
     }
 ]
