@@ -2200,5 +2200,69 @@
                      "serverless"
                  ],
         "addedAt":  "2026-12-04T13:23:31.735Z"
+    },
+    {
+        "id":  "post-f3889b35",
+        "url":  "https://codinggopher.com/",
+        "group":  "The Coding Gopher",
+        "category":  "Career \u0026 Learning",
+        "title":  "The Coding Gopher: Software Engineering Courses, Visually Explained",
+        "snippet":  "Animated video courses on System Design, AI Engineering, Backend and Cloud, aimed at going from junior to senior by thinking in systems, not snippets.",
+        "image":  "https://codinggopher.com/og/site.png",
+        "tags":  [
+                     "courses",
+                     "system-design",
+                     "backend",
+                     "ai-engineering"
+                 ],
+        "addedAt":  "2026-12-07T13:55:20.607Z"
+    },
+    {
+        "id":  "post-4e89d27e",
+        "url":  "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
+        "group":  "freeCodeCamp",
+        "category":  "Security",
+        "title":  "Learn Cybersecurity for Back End Developers",
+        "snippet":  "A course on threat modelling with STRIDE and the OWASP Top 10, the web vulnerabilities developers most often ship to production, and how to avoid them.",
+        "image":  "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg",
+        "tags":  [
+                     "security",
+                     "owasp",
+                     "stride",
+                     "backend"
+                 ],
+        "addedAt":  "2026-12-07T13:55:28.765Z"
+    },
+    {
+        "id":  "post-bb20916e",
+        "url":  "https://www.freecodecamp.org/news/how-opentelemetry-works/",
+        "group":  "freeCodeCamp",
+        "category":  "DevOps \u0026 Cloud",
+        "title":  "How OpenTelemetry Works: A Complete Guide",
+        "snippet":  "A complete guide to OpenTelemetry for developers and DevOps engineers: how traces, metrics and logs are collected for observability and debugging distributed systems.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32307170-27b3-463c-bae9-da3dbfd2a634.png",
+        "tags":  [
+                     "opentelemetry",
+                     "observability",
+                     "monitoring",
+                     "distributed-systems"
+                 ],
+        "addedAt":  "2026-12-07T13:55:32.114Z"
+    },
+    {
+        "id":  "post-27c08892",
+        "url":  "https://www.freecodecamp.org/news/claude-code-observability-with-opentelemetry/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "Claude Code Observability with OpenTelemetry",
+        "snippet":  "How to use OpenTelemetry to get visibility into what agentic coding tools like Claude Code are doing as more development work moves to agents.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/2a729ee5-e1b9-4198-91cd-251b9c12867f.png",
+        "tags":  [
+                     "claude-code",
+                     "opentelemetry",
+                     "observability",
+                     "ai-agents"
+                 ],
+        "addedAt":  "2026-12-07T13:55:40.296Z"
     }
 ]
