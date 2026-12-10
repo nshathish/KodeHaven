@@ -8,10 +8,10 @@
         "snippet":  "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model.",
         "image":  "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/build-a-decision-powered-net-agent-with-microsoft-agent-framework-and-microsoft-foundry.webp",
         "tags":  [
-                     "dotnet",
-                     "ai-agents",
-                     "microsoft-foundry"
-                 ],
+            "dotnet",
+            "ai-agents",
+            "microsoft-foundry"
+        ],
         "addedAt":  "2026-12-03T10:31:17.575Z"
     },
     {
@@ -23,54 +23,54 @@
         "snippet":  "This isn’t just your average AI agent tutorial. We just posted a course on the freeCodeCamp.org YouTube channel that is all about getting things done. Lane Wagner of boot.dev will teach you to build your very own AI coding agent from scratch. Using P...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1756907810696/792bacff-78f6-4142-924b-03d48f3cf474.png",
         "tags":  [
-                     "python",
-                     "ai-agents"
-                 ],
+            "python",
+            "ai-agents"
+        ],
         "addedAt":  "2026-12-03T10:36:15.891Z"
     },
     {
         "id":  "post-f2eb1847",
         "url":  "https://www.freecodecamp.org/news/build-production-ready-ci-cd-pipeline-for-monorepo-based-microservices-system/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "How I Built a Production-Ready CI/CD Pipeline for a Monorepo-Based Microservices System with Jenkins, Docker Compose, and Traefik",
         "snippet":  "This tutorial is a complete, real-world guide to building a production-ready CI/CD pipeline using Jenkins, Docker Compose, and Traefik on a single Linux server. You’ll learn how to expose services on",
         "image":  "https://cdn.hashnode.com/uploads/covers/66cb39fcaa2a09f9a8d691c1/d59c62f5-e376-4f09-851f-83e437f9960a.png",
         "tags":  [
-                     "ci-cd",
-                     "jenkins",
-                     "docker",
-                     "microservices"
-                 ],
+            "ci-cd",
+            "jenkins",
+            "docker",
+            "microservices"
+        ],
         "addedAt":  "2026-12-03T10:36:16.334Z"
     },
     {
         "id":  "post-fdcbb798",
         "url":  "https://www.freecodecamp.org/news/3d-web-development-with-blender-and-three-js/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "3D Web Development with Blender and Three.js",
         "snippet":  "Take your creative web development to the next level by building an interactive 3D cozy cafe portfolio from scratch using Blender and Three.js. We just posted a course on the freeCodeCamp YouTube chan",
         "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/2b3acf85-fe97-49cc-b45f-e361cff56037.jpg",
         "tags":  [
-                     "threejs",
-                     "blender",
-                     "3d"
-                 ],
+            "threejs",
+            "blender",
+            "3d"
+        ],
         "addedAt":  "2026-12-03T10:36:16.677Z"
     },
     {
         "id":  "post-0981376c",
         "url":  "https://www.freecodecamp.org/news/how-to-use-postgresql-as-a-cache-queue-and-search-engine/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "How to Use PostgreSQL as a Cache, Queue, and Search Engine",
         "snippet":  "\"Just use Postgres\" has been circulating as advice for years, but most articles arguing for it are opinion pieces. I wanted hard numbers. So I built a benchmark suite that pits vanilla PostgreSQL agai",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6fcdd3c0-eead-42a7-b2f0-cf4c6a3d06dc.png",
         "tags":  [
-                     "postgresql",
-                     "databases"
-                 ],
+            "postgresql",
+            "databases"
+        ],
         "addedAt":  "2026-12-03T10:36:17.357Z"
     },
     {
@@ -82,71 +82,71 @@
         "snippet":  "Voice is the next frontier of conversational AI. It is the most natural modality for people to chat and interact with another intelligent being. In the past year, frontier AI labs such as OpenAI, xAI, Anthropic, Meta, and Google have all released rea...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1761073279608/a73ce2cd-c95e-4f8b-b529-8774ce39a43f.png",
         "tags":  [
-                     "voice-ai",
-                     "ai-agents",
-                     "open-source"
-                 ],
+            "voice-ai",
+            "ai-agents",
+            "open-source"
+        ],
         "addedAt":  "2026-12-03T10:36:18.093Z"
     },
     {
         "id":  "post-2cdecd35",
         "url":  "https://tiger4589.github.io/2026/10/02/sse-with-authentication.html",
-        "group":  "Paul Karam\u0027s Developer Notes",
+        "group":  "Paul Karam's Developer Notes",
         "category":  ".NET",
         "title":  "How to Authenticate Server-Sent Events in ASP.NET Core",
         "snippet":  "After a talk I gave about the difference between SSE and SignalR, and how to implement user-targeted messages in both of the tools, I was asked a very important question that I hadn’t covered during the session. “Can an SSE be authenticated? (does it have Authorization headers)”. Since SSE is simply a way to stream events to the clients, via a normal HTTP request, the short answer is yes. The longer answer depends on what client/API you use. In this article, I explain the different ways to use SSE with authenticated users, what the pitfalls are, and how to avoid them.",
         "image":  "How to Authenticate Server-Sent Events in ASP.NET Core | Paul Karam’s Developer Notes",
         "tags":  [
-                     "dotnet",
-                     "aspnet-core",
-                     "sse",
-                     "auth"
-                 ],
+            "dotnet",
+            "aspnet-core",
+            "sse",
+            "auth"
+        ],
         "addedAt":  "2026-12-03T10:36:19.071Z"
     },
     {
         "id":  "post-d7b21833",
         "url":  "https://www.freecodecamp.org/news/how-to-set-up-openid-connect-oidc-in-github-actions-for-aws/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "How to Set Up OpenID Connect (OIDC) in GitHub Actions for AWS",
-        "snippet":  "If you\u0027ve been storing AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY as GitHub Secrets to deploy to AWS, you\u0027re not alone. It\u0027s the most common approach and it\u0027s also one of the biggest security risks i",
+        "snippet":  "If you've been storing AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY as GitHub Secrets to deploy to AWS, you're not alone. It's the most common approach and it's also one of the biggest security risks i",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/83b71e24-b63b-42a4-ac1c-d59e226da6c3.png",
         "tags":  [
-                     "github-actions",
-                     "aws",
-                     "oidc"
-                 ],
+            "github-actions",
+            "aws",
+            "oidc"
+        ],
         "addedAt":  "2026-12-03T10:36:19.781Z"
     },
     {
         "id":  "post-d91558a1",
         "url":  "https://www.youtube.com/watch?v=Hjth_qL6ok8",
         "group":  "YouTube",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "Now that everything is agentic, what should I be learning?",
         "snippet":  "As traditional app logic moves into agents, Filisha Shah has one answer: learn observability, evaluations, and evaluators. Agents are non-deterministic, so k...",
         "image":  "https://i.ytimg.com/vi/Hjth_qL6ok8/maxresdefault.jpg",
         "tags":  [
-                     "career",
-                     "ai-agents",
-                     "video"
-                 ],
+            "career",
+            "ai-agents",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:36:20.687Z"
     },
     {
         "id":  "post-91314b17",
         "url":  "https://www.freecodecamp.org/news/build-ai-apps-in-the-browser-with-tensorflow-js-and-webgpu/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Build AI Apps in the Browser with TensorFlow.js and WebGPU",
         "snippet":  "Most developers think of AI the same way: you send data to a server, the server thinks, you get a response back. That mental model made sense for a long time. It still makes sense for a lot of use cas",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/87141e6b-7529-4278-a2fa-ee8e4d9f9062.png",
         "tags":  [
-                     "tensorflowjs",
-                     "webgpu",
-                     "machine-learning"
-                 ],
+            "tensorflowjs",
+            "webgpu",
+            "machine-learning"
+        ],
         "addedAt":  "2026-12-03T10:36:21.073Z"
     },
     {
@@ -158,40 +158,40 @@
         "snippet":  "Build Agentic UI with the new Blazor AI components for streamed content, tools, approvals, shared state, and generative experiences.",
         "image":  "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/09/build-agentic-ui-with-the-new-blazor-ai-components.webp",
         "tags":  [
-                     "dotnet",
-                     "blazor",
-                     "ai-agents"
-                 ],
+            "dotnet",
+            "blazor",
+            "ai-agents"
+        ],
         "addedAt":  "2026-12-03T10:36:21.445Z"
     },
     {
         "id":  "post-07ce540e",
         "url":  "https://www.freecodecamp.org/news/how-to-build-a-code-graph-in-typescript-using-vs-code-language-apis/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
-        "title":  "How to Build a Code Graph in TypeScript Using VS Code\u0027s Language APIs",
-        "snippet":  "Modern codebases are becoming increasingly difficult to navigate. This isn\u0027t necessarily because developers are writing more code themselves. It\u0027s mostly because coding assistants are generating hundr",
+        "category":  "Web & Frontend",
+        "title":  "How to Build a Code Graph in TypeScript Using VS Code's Language APIs",
+        "snippet":  "Modern codebases are becoming increasingly difficult to navigate. This isn't necessarily because developers are writing more code themselves. It's mostly because coding assistants are generating hundr",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/2101c28a-d568-4841-95e6-ab066d2cf27f.png",
         "tags":  [
-                     "typescript",
-                     "vscode",
-                     "developer-tools"
-                 ],
+            "typescript",
+            "vscode",
+            "developer-tools"
+        ],
         "addedAt":  "2026-12-03T10:36:22.194Z"
     },
     {
         "id":  "post-8f742bd1",
         "url":  "https://www.kdnuggets.com/quantization-and-pruning-methods-to-make-your-llm-leaner",
         "group":  "KDnuggets",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Quantization and Pruning Methods to Make Your LLM Leaner",
         "snippet":  "This article walks through what each technique actually does, why skipping them costs real money and real latency, and then gets hands-on with five specific methods people are running in production right now, each with working code you can adapt today.",
         "image":  "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-Quantization-and-Pruning-Methods-to-Make-Your-LLM-Leaner-scaled.png",
         "tags":  [
-                     "llm",
-                     "quantization",
-                     "local-llm"
-                 ],
+            "llm",
+            "quantization",
+            "local-llm"
+        ],
         "addedAt":  "2026-12-03T10:36:22.683Z"
     },
     {
@@ -203,54 +203,54 @@
         "snippet":  "When you run a single AI agent, debugging is straightforward. You read the log, you see what happened. When you run five agents in a swarm, each spawning its own tool calls and producing its own outpu",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/308710e6-cfe6-4007-887a-c49a5e2e6b9a.png",
         "tags":  [
-                     "ai-agents",
-                     "observability",
-                     "jaeger"
-                 ],
+            "ai-agents",
+            "observability",
+            "jaeger"
+        ],
         "addedAt":  "2026-12-03T10:41:45.740Z"
     },
     {
         "id":  "post-22e959a8",
         "url":  "https://www.freecodecamp.org/news/how-to-build-your-own-language-specific-llm-handbook/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Build Your Own Language-Specific LLM [Full Handbook]",
-        "snippet":  "What if you could build your own LLM, one that speaks your native language, all from scratch? That\u0027s exactly what we\u0027ll do in this tutorial. The best way to understand how LLMs work is by actually bui",
+        "snippet":  "What if you could build your own LLM, one that speaks your native language, all from scratch? That's exactly what we'll do in this tutorial. The best way to understand how LLMs work is by actually bui",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/bbdca07e-40a3-4b6e-955f-9573f895154a.png",
         "tags":  [
-                     "llm",
-                     "training"
-                 ],
+            "llm",
+            "training"
+        ],
         "addedAt":  "2026-12-03T10:41:46.135Z"
     },
     {
         "id":  "post-d1d63a45",
         "url":  "https://www.freecodecamp.org/news/code-an-llm-from-scratch-theory-to-rlhf/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Code an LLM From Scratch – Theory to RLHF",
-        "snippet":  "How do LLMs actually work? We just posted a course on the freeCodeCamp.org YouTube channel that will teach you how to build a large language model from scratch using pure PyTorch. This isn\u0027t your typical course that just scratches the surface. It’s a...",
+        "snippet":  "How do LLMs actually work? We just posted a course on the freeCodeCamp.org YouTube channel that will teach you how to build a large language model from scratch using pure PyTorch. This isn't your typical course that just scratches the surface. It’s a...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1758631000000/c6abd414-46ed-4fec-af5f-3cd694f5af71.png",
         "tags":  [
-                     "llm",
-                     "rlhf",
-                     "training"
-                 ],
+            "llm",
+            "rlhf",
+            "training"
+        ],
         "addedAt":  "2026-12-03T10:41:46.517Z"
     },
     {
         "id":  "post-9ab86149",
         "url":  "https://www.freecodecamp.org/news/understanding-proxies-and-reverse-proxies-your-gateway-to-secure-networking/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "Understanding Proxies and Reverse Proxies: Your Gateway to Secure Networking",
         "snippet":  "As our lives become increasingly digital, the need for secure networking solutions is more important than ever. Whether you’re browsing the web or managing a corporate network, the role of proxies is",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8cf050c7-173f-4298-90e0-8627613c0cab.png",
         "tags":  [
-                     "networking",
-                     "proxies",
-                     "security"
-                 ],
+            "networking",
+            "proxies",
+            "security"
+        ],
         "addedAt":  "2026-12-03T10:41:46.964Z"
     },
     {
@@ -258,13 +258,13 @@
         "url":  "https://www.freecodecamp.org/news/build-ai-agents-apis-and-full-stack-apps-with-meta-muse-code-muse-spark/",
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
-        "title":  "Build AI Agents, APIs, and Full-Stack Apps with Meta Muse Code \u0026 Muse Spark",
+        "title":  "Build AI Agents, APIs, and Full-Stack Apps with Meta Muse Code & Muse Spark",
         "snippet":  "As AI developer tooling expands, vertically integrated ecosystems offer powerful alternatives for building software. In this comprehensive three-hour course on the freeCodeCamp.org YouTube channel, in",
         "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/5d21f676-c2cc-4105-959a-54cd41f6f55f.jpg",
         "tags":  [
-                     "ai-agents",
-                     "full-stack"
-                 ],
+            "ai-agents",
+            "full-stack"
+        ],
         "addedAt":  "2026-12-03T10:41:47.567Z"
     },
     {
@@ -273,13 +273,13 @@
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
         "title":  "How to Build a Multi-Agent Trading Research System with LangChain Deep Agents [Full Handbook]",
-        "snippet":  "A trading research agent can write strategy code, run a backtest, inspect the results, and keep revising the strategy. The harder problem is making sure that this loop doesn\u0027t turn into an uncontrolle",
+        "snippet":  "A trading research agent can write strategy code, run a backtest, inspect the results, and keep revising the strategy. The harder problem is making sure that this loop doesn't turn into an uncontrolle",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/f0e9a966-883b-463b-b560-09f3b4c57880.png",
         "tags":  [
-                     "langchain",
-                     "ai-agents",
-                     "trading"
-                 ],
+            "langchain",
+            "ai-agents",
+            "trading"
+        ],
         "addedAt":  "2026-12-03T10:41:48.014Z"
     },
     {
@@ -288,13 +288,13 @@
         "group":  "freeCodeCamp",
         "category":  "Security",
         "title":  "CSRF from Scratch: Browser Mechanics, Attacks, and Spring Security Implementation [Full Handbook]",
-        "snippet":  "If you\u0027ve ever built a web application or configured Spring Security, you\u0027ve almost certainly encountered Cross-Site Request Forgery (CSRF). In my previous guide, How OAuth 2.0 Works: A Practical Guid",
+        "snippet":  "If you've ever built a web application or configured Spring Security, you've almost certainly encountered Cross-Site Request Forgery (CSRF). In my previous guide, How OAuth 2.0 Works: A Practical Guid",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/20e903c5-9011-4f14-b714-974e32d43f3c.png",
         "tags":  [
-                     "csrf",
-                     "spring-security",
-                     "web-security"
-                 ],
+            "csrf",
+            "spring-security",
+            "web-security"
+        ],
         "addedAt":  "2026-12-03T10:41:48.405Z"
     },
     {
@@ -306,9 +306,9 @@
         "snippet":  "Every developer eventually has a workflow they repeat. A way they write commit messages. A checklist they run before opening a pull request. A structure they follow when reviewing code. They do it man",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c0947834-4b11-46c6-ab61-994667e70a7e.png",
         "tags":  [
-                     "claude-code",
-                     "ai-coding"
-                 ],
+            "claude-code",
+            "ai-coding"
+        ],
         "addedAt":  "2026-12-03T10:41:48.743Z"
     },
     {
@@ -316,13 +316,13 @@
         "url":  "https://www.freecodecamp.org/news/agentic-ai-using-langgraph-build-ai-agents-automate-workflows/",
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
-        "title":  "Agentic AI using LangGraph – Build AI Agents \u0026 Automate Workflows",
+        "title":  "Agentic AI using LangGraph – Build AI Agents & Automate Workflows",
         "snippet":  "We are rapidly moving past standard, single-prompt Large Language Models and entering the era of autonomous AI agents. To help you master this new paradigm, we have just published a massive, comprehen",
         "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/d09f5182-8b2e-4cb8-b376-7b61658769fe.jpg",
         "tags":  [
-                     "langgraph",
-                     "ai-agents"
-                 ],
+            "langgraph",
+            "ai-agents"
+        ],
         "addedAt":  "2026-12-03T10:41:49.119Z"
     },
     {
@@ -334,10 +334,10 @@
         "snippet":  "Cloud infrastructure has become deeply programmable over the past decade. Nearly every platform exposes APIs that allow developers to create applications, provision databases, configure networking, an",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/69bdba8c-6915-4d8c-ab35-1f5d06824f50.png",
         "tags":  [
-                     "ai-agents",
-                     "cloud",
-                     "infrastructure"
-                 ],
+            "ai-agents",
+            "cloud",
+            "infrastructure"
+        ],
         "addedAt":  "2026-12-03T10:41:49.491Z"
     },
     {
@@ -346,42 +346,42 @@
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
         "title":  "How to Use the Model Context Protocol to Build a Personal Financial Assistant",
-        "snippet":  "LLMs are great at writing market commentary. The problem is they can sound confident even when they haven\u0027t looked at any data. That’s fine for casual chat, but it’s not fine if you’re building a feat",
+        "snippet":  "LLMs are great at writing market commentary. The problem is they can sound confident even when they haven't looked at any data. That’s fine for casual chat, but it’s not fine if you’re building a feat",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/d0911eef-bfd9-49f7-92ce-8890d8222efd.png",
         "tags":  [
-                     "mcp",
-                     "ai-agents",
-                     "finance"
-                 ],
+            "mcp",
+            "ai-agents",
+            "finance"
+        ],
         "addedAt":  "2026-12-03T10:41:50.036Z"
     },
     {
         "id":  "post-640347d6",
         "url":  "https://www.freecodecamp.org/news/how-dns-works-the-internets-address-book/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
-        "title":  "How DNS Works: A Guide to Understanding the Internet\u0027s Address Book",
+        "category":  "DevOps & Cloud",
+        "title":  "How DNS Works: A Guide to Understanding the Internet's Address Book",
         "snippet":  "The Domain Name System (DNS) translates domain names (like example.com) into IP addresses (like 192.0.2.1) so we can easily access websites. In this guide, you’ll learn how DNS resolution starts, its step-by-step process, how caching works, and the r...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1747235471002/8fbe4d7e-f1cb-4faf-a6a5-8dcaf38d58f3.png",
         "tags":  [
-                     "dns",
-                     "networking"
-                 ],
+            "dns",
+            "networking"
+        ],
         "addedAt":  "2026-12-03T10:41:50.375Z"
     },
     {
         "id":  "post-ce493c8e",
         "url":  "https://www.freecodecamp.org/news/the-etl-pipeline-handbook-how-to-build-a-production-grade-pipeline-in-python/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "The ETL Pipeline Handbook: How to Build a Production-Grade Pipeline in Python",
-        "snippet":  "Tracking flood risk takes one unglamorous but essential thing: clean and structured data. In this tutorial, you\u0027ll build a data pipeline yourself. You\u0027ll create a Python ETL (Extract, Transform, Load)",
+        "snippet":  "Tracking flood risk takes one unglamorous but essential thing: clean and structured data. In this tutorial, you'll build a data pipeline yourself. You'll create a Python ETL (Extract, Transform, Load)",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/36906090-d056-4207-8632-fcdf35843018.png",
         "tags":  [
-                     "etl",
-                     "python",
-                     "data-engineering"
-                 ],
+            "etl",
+            "python",
+            "data-engineering"
+        ],
         "addedAt":  "2026-12-03T10:41:50.778Z"
     },
     {
@@ -390,14 +390,14 @@
         "group":  "YouTube",
         "category":  ".NET",
         "title":  ".NET Data Community Standup: Temporal tables and constraints in SQL Server and PostgreSQL 18",
-        "snippet":  "In this session we\u0027ll take a deep look at temporal tables and constraints in database. The recently-released PostgreSQL 18 contains new temporal constraint f...",
+        "snippet":  "In this session we'll take a deep look at temporal tables and constraints in database. The recently-released PostgreSQL 18 contains new temporal constraint f...",
         "image":  "https://i.ytimg.com/vi/BcbhBFm1MuU/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "sql-server",
-                     "postgresql",
-                     "video"
-                 ],
+            "dotnet",
+            "sql-server",
+            "postgresql",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:41:51.951Z"
     },
     {
@@ -405,13 +405,13 @@
         "url":  "https://www.freecodecamp.org/news/a-beginners-guide-to-automation-with-n8n/",
         "group":  "freeCodeCamp",
         "category":  "Automation",
-        "title":  "A Beginner\u0027s Guide to Automation with n8n",
+        "title":  "A Beginner's Guide to Automation with n8n",
         "snippet":  "Automation has become one of the most valuable skills for any technical team. It helps eliminate repetitive work, speeds up business operations, and lets you focus on creative or strategic tasks.  Whether it’s moving data between apps, triggering act...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1762183395684/27b7a207-3768-46a6-8c44-de08ccccd40d.png",
         "tags":  [
-                     "n8n",
-                     "automation"
-                 ],
+            "n8n",
+            "automation"
+        ],
         "addedAt":  "2026-12-03T10:41:52.479Z"
     },
     {
@@ -423,40 +423,40 @@
         "snippet":  "Learn how to build an Azure DevOps Release Pipeline that automatically deploys an ASP.NET Core application to IIS running on an Azure Virtual Machine. This v...",
         "image":  "https://i.ytimg.com/vi/VpxdLdYIEr8/maxresdefault.jpg",
         "tags":  [
-                     "azure-devops",
-                     "ci-cd",
-                     "dotnet",
-                     "video"
-                 ],
+            "azure-devops",
+            "ci-cd",
+            "dotnet",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:41:53.542Z"
     },
     {
         "id":  "post-06f6dc04",
         "url":  "https://www.docker.com/blog/run-openclaw-securely-in-docker-sandboxes/",
         "group":  "Docker Blog",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "Run OpenClaw Securely in Docker Sandboxes",
         "snippet":  "Run OpenClaw in a Docker Sandbox with Docker Model Runner for private, local AI coding; no API keys, no cloud costs, strong isolation.",
         "image":  "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
         "tags":  [
-                     "docker",
-                     "sandboxes",
-                     "ai-agents"
-                 ],
+            "docker",
+            "sandboxes",
+            "ai-agents"
+        ],
         "addedAt":  "2026-12-03T10:42:01.629Z"
     },
     {
         "id":  "post-b6198ade",
         "url":  "https://dev.to/nmiller15/build-a-database-connection-framework-in-133-lines-of-code-pfg",
         "group":  "DEV Community",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "Build a Database Connection Framework In 133 Lines Of Code",
         "snippet":  "Build a Database Connection Framework In 133 Lines Of Code",
         "image":  "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fzcabir2bb1xu4lqjj7jp.png",
         "tags":  [
-                     "databases",
-                     "frameworks"
-                 ],
+            "databases",
+            "frameworks"
+        ],
         "addedAt":  "2026-12-03T10:42:04.710Z"
     },
     {
@@ -468,11 +468,11 @@
         "snippet":  "Building AI agents is getting easier. Deploying them as part of a real application, with multiple services, persistent state, and production",
         "image":  "https://devblogs.microsoft.com/wp-content/uploads/2026/03/agentframework-interviewcoach-thumbnail.webp",
         "tags":  [
-                     "dotnet",
-                     "ai-agents",
-                     "mcp",
-                     "aspire"
-                 ],
+            "dotnet",
+            "ai-agents",
+            "mcp",
+            "aspire"
+        ],
         "addedAt":  "2026-12-03T10:42:05.081Z"
     },
     {
@@ -484,24 +484,24 @@
         "snippet":  "What does a real AI agent application look like beyond Hello World? Using the open-source Interview Coach sample, we’ll explore production patterns for build...",
         "image":  "https://i.ytimg.com/vi/_b2RvYAlyUQ/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "ai-agents",
-                     "video"
-                 ],
+            "dotnet",
+            "ai-agents",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:42:06.110Z"
     },
     {
         "id":  "post-00400903",
         "url":  "https://www.kdnuggets.com/10-python-libraries-every-llm-engineer-should-know",
         "group":  "KDnuggets",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "10 Python Libraries Every LLM Engineer Should Know",
-        "snippet":  "Interested in becoming an LLM engineer? Here\u0027s a list of Python libraries you\u0027ll find essential for your work.",
+        "snippet":  "Interested in becoming an LLM engineer? Here's a list of Python libraries you'll find essential for your work.",
         "image":  "https://www.kdnuggets.com/wp-content/uploads/bala-llm-engineer-python-libraries.png",
         "tags":  [
-                     "python",
-                     "llm"
-                 ],
+            "python",
+            "llm"
+        ],
         "addedAt":  "2026-12-03T10:42:06.408Z"
     },
     {
@@ -511,12 +511,12 @@
         "category":  "Security",
         "title":  "Securing APIs using ASP.NET Core and OAuth 2.0 DPoP",
         "snippet":  "This article shows how an ASP.NET Core application can access an ASP.NET Core API using OAuth Demonstrating Proof-of-Possession (DPoP). This is a really powerful security enhancement which is relat…",
-        "image":  "https://i0.wp.com/damienbod.com/wp-content/uploads/2023/08/dpop_aspnetcore_01.png?fit=1200%2C518\u0026ssl=1",
+        "image":  "https://i0.wp.com/damienbod.com/wp-content/uploads/2023/08/dpop_aspnetcore_01.png?fit=1200%2C518&ssl=1",
         "tags":  [
-                     "dotnet",
-                     "oauth",
-                     "dpop"
-                 ],
+            "dotnet",
+            "oauth",
+            "dpop"
+        ],
         "addedAt":  "2026-12-03T10:59:06.979Z"
     },
     {
@@ -528,10 +528,10 @@
         "snippet":  "Understand what HSTS is, why ASP.NET Core",
         "image":  "https://khalidabuhakmeh.com/og-image/v2/what-is-hsts-and-why-is-it-in-my-aspnet-core-app.png",
         "tags":  [
-                     "dotnet",
-                     "hsts",
-                     "web-security"
-                 ],
+            "dotnet",
+            "hsts",
+            "web-security"
+        ],
         "addedAt":  "2026-12-03T10:59:07.656Z"
     },
     {
@@ -543,52 +543,52 @@
         "snippet":  "This post shows how to implement an ASP.NET Core application which uses OpenID Connect and OAuth PAR for authentication. The client application uses Keycloak as the identity provider. The Keycloak …",
         "image":  "https://damienbod.com/wp-content/uploads/2024/09/oauth-par-keycloak_01.png",
         "tags":  [
-                     "dotnet",
-                     "oidc",
-                     "keycloak",
-                     "aspire"
-                 ],
+            "dotnet",
+            "oidc",
+            "keycloak",
+            "aspire"
+        ],
         "addedAt":  "2026-12-03T10:59:08.357Z"
     },
     {
         "id":  "post-8448e274",
         "url":  "https://javatechonline.com/predefined-functional-interfaces/",
         "group":  "JavaTechOnline",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "Predefined Functional Interfaces In Java 8",
         "snippet":  "predefined functional interfaces in java 8, predefined functional interface in java, Java 8 Functional Interfaces, Predicate, Function, Consumer, Supplier",
         "image":  "https://javatechonline.com/wp-content/uploads/2021/04/image6-1.jpg",
         "tags":  [
-                     "java"
-                 ],
+            "java"
+        ],
         "addedAt":  "2026-12-03T10:59:09.404Z"
     },
     {
         "id":  "post-6b0044f8",
         "url":  "https://www.freecodecamp.org/news/api-testing-with-postman-a-step-by-step-guide-using-the-spotify-api/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "API Testing with Postman: A Step-by-Step Guide Using the Spotify API",
         "snippet":  "🎯 The Objective In this guide, I’ll introduce you to Postman, a popular API development and testing tool. If you are a beginner mainly focused on frontend development, you may not have had much experience fetching data from an API. And in that case ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/stock/unsplash/uv5_bsypFUM/upload/ef5e3375e4ea08db6b5addd47afbc82f.jpeg",
         "tags":  [
-                     "postman",
-                     "api-testing"
-                 ],
+            "postman",
+            "api-testing"
+        ],
         "addedAt":  "2026-12-03T10:59:09.970Z"
     },
     {
         "id":  "post-ef88e021",
         "url":  "https://www.freecodecamp.org/news/learn-threejs-by-building-five-projects/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "Learn Three.js By Building Five Projects",
         "snippet":  "Three.js is a powerful JavaScript library that simplifies the process of creating 3D graphics in the browser. We just released a video course on the freeCodeCamp.org YouTube channel that will teach you how to use Three.js by guiding you through build...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1718199206429/fa28f06e-1fe1-48cd-a1f7-59d513e4124e.jpeg",
         "tags":  [
-                     "threejs",
-                     "3d"
-                 ],
+            "threejs",
+            "3d"
+        ],
         "addedAt":  "2026-12-03T10:59:10.569Z"
     },
     {
@@ -600,10 +600,10 @@
         "snippet":  "James is joined by Anthony from the Python Cloud Advocacy team at Microsoft to talk about his latest experiment to help .NET developers leverage Python code ...",
         "image":  "https://i.ytimg.com/vi/U4-95gMT_UA/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "python",
-                     "video"
-                 ],
+            "dotnet",
+            "python",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:59:11.610Z"
     },
     {
@@ -615,10 +615,10 @@
         "snippet":  "Master optimistic concurrency control in EF Core with this comprehensive step-by-step tutorial! Learn how to implement a robust concurrency control mechanism...",
         "image":  "https://i.ytimg.com/vi/EXcCk9-cr3U/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "concurrency",
-                     "video"
-                 ],
+            "dotnet",
+            "concurrency",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:59:12.627Z"
     },
     {
@@ -630,11 +630,11 @@
         "snippet":  "Want to master Clean Architecture? Go here: https://bit.ly/3PupkOJWant to unlock Modular Monoliths? Go here: https://bit.ly/3SXlzStJoin a community of 1000+ ...",
         "image":  "https://i.ytimg.com/vi/aVyCa1RhZIc/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "resilience",
-                     "polly",
-                     "video"
-                 ],
+            "dotnet",
+            "resilience",
+            "polly",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:59:13.928Z"
     },
     {
@@ -646,37 +646,37 @@
         "snippet":  "Introducing a new command line tool dotnet scaffold, a new interactive way to create projects in .NET.",
         "image":  "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2024/11/dotnetscaffold.jpg",
         "tags":  [
-                     "dotnet",
-                     "tooling"
-                 ],
+            "dotnet",
+            "tooling"
+        ],
         "addedAt":  "2026-12-03T10:59:14.249Z"
     },
     {
         "id":  "post-fd020d73",
         "url":  "https://levelup.gitconnected.com/fourier-analysis-networks-fans-are-here-to-break-barriers-in-ai-1c521c6656bc",
         "group":  "Level Up Coding",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Fourier Analysis Networks (FANs) Are Here To Break Barriers In AI",
         "snippet":  "A deep dive into Fourier Analysis Networks (FANs), a novel neural network architecture and learning to build one from scratch.",
         "image":  "https://miro.medium.com/v2/resize:fit:1200/1*bj6WAPuLnMqJ-hVs12QZXA.jpeg",
         "tags":  [
-                     "neural-networks",
-                     "research"
-                 ],
+            "neural-networks",
+            "research"
+        ],
         "addedAt":  "2026-12-03T10:59:19.853Z"
     },
     {
         "id":  "post-8d595da8",
         "url":  "https://dev.to/juniourrau/supercharge-your-debugging-skills-with-the-consoletrace-425p",
         "group":  "DEV Community",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "Supercharge your debugging skills with console.trace",
-        "snippet":  "Summary   🔍 What\u0027s your debugging superpower? Mine was discovering console.trace() - it...",
+        "snippet":  "Summary   🔍 What's your debugging superpower? Mine was discovering console.trace() - it...",
         "image":  "https://media2.dev.to/dynamic/image/width=1000,height=500,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fixjqy4k46498xl711yuo.png",
         "tags":  [
-                     "javascript",
-                     "debugging"
-                 ],
+            "javascript",
+            "debugging"
+        ],
         "addedAt":  "2026-12-03T10:59:20.226Z"
     },
     {
@@ -688,53 +688,53 @@
         "snippet":  "1. Clerk 🗝️   Clerk helps developers build user management. Provide streamlined user...",
         "image":  "https://media2.dev.to/dynamic/image/width=1000,height=500,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fwus6ugxr3pgjrj5e3ppq.png",
         "tags":  [
-                     "auth",
-                     "frameworks"
-                 ],
+            "auth",
+            "frameworks"
+        ],
         "addedAt":  "2026-12-03T10:59:20.593Z"
     },
     {
         "id":  "post-20c0fc01",
         "url":  "https://www.youtube.com/watch?v=KdnxzgSNLTU",
         "group":  "YouTube",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "Building an Order Management System in Golang",
-        "snippet":  "Check out the most recent version of this video: https://youtu.be/o8FZ_rN26oo► Join \u0026 Access the full course: https://selfmadeengineer.comIn this course inst...",
+        "snippet":  "Check out the most recent version of this video: https://youtu.be/o8FZ_rN26oo► Join & Access the full course: https://selfmadeengineer.comIn this course inst...",
         "image":  "https://i.ytimg.com/vi/KdnxzgSNLTU/maxresdefault.jpg",
         "tags":  [
-                     "go",
-                     "microservices",
-                     "video"
-                 ],
+            "go",
+            "microservices",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:59:21.814Z"
     },
     {
         "id":  "post-5b943455",
         "url":  "https://www.youtube.com/watch?v=fJIsqZmQVZQ",
         "group":  "YouTube",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "Code a Chess Game with Stockfish API – JavaScript Tutorial",
         "snippet":  "Learn how to code a chess game that can be played against another person or a computer, using the Stockfish API. The tutorial uses JavaScript and Angular, bu...",
         "image":  "https://i.ytimg.com/vi/fJIsqZmQVZQ/maxresdefault.jpg",
         "tags":  [
-                     "javascript",
-                     "games",
-                     "video"
-                 ],
+            "javascript",
+            "games",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:59:22.838Z"
     },
     {
         "id":  "post-39928da3",
         "url":  "https://dev.to/hanzla-baig/300-free-apis-every-developer-needs-to-know-2ohm",
         "group":  "DEV Community",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "300+ FREE APIs Every Developer Needs to Know",
         "snippet":  "💎 Must-Know Pick : ROIC.ai Financial Data API ( @vladcx )   Before the full list — one API...",
         "image":  "https://media2.dev.to/dynamic/image/width=1000,height=500,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fot5bsdbpostercqfexfo.png",
         "tags":  [
-                     "apis",
-                     "resources"
-                 ],
+            "apis",
+            "resources"
+        ],
         "addedAt":  "2026-12-03T10:59:23.311Z"
     },
     {
@@ -746,10 +746,10 @@
         "snippet":  "The article looks at managing user delegated access tokens for a downstream API in an ASP.NET Core web application. There are many ways of implementing this, all with advantages and disadvantages. …",
         "image":  "https://damienbod.com/wp-content/uploads/2025/01/context.png",
         "tags":  [
-                     "dotnet",
-                     "oauth",
-                     "tokens"
-                 ],
+            "dotnet",
+            "oauth",
+            "tokens"
+        ],
         "addedAt":  "2026-12-03T10:59:31.400Z"
     },
     {
@@ -761,38 +761,38 @@
         "snippet":  "Understanding Semantic Kernel with C# Examples",
         "image":  "https://miro.medium.com/v2/resize:fit:1200/1*7kaew_HRmrYJ-WeRr8fNCw.png",
         "tags":  [
-                     "dotnet",
-                     "semantic-kernel"
-                 ],
+            "dotnet",
+            "semantic-kernel"
+        ],
         "addedAt":  "2026-12-03T10:59:34.453Z"
     },
     {
         "id":  "post-57beaf76",
         "url":  "https://www.thenetworkdna.com/",
         "group":  "The Network DNA",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "The Network DNA: Networking, Cloud, and Security Technology Blog",
         "snippet":  "The Network DNA: Cisco SD-WAN, routing, switching, data center, security and cloud networking guides, configs for network engineers.",
         "image":  "DEFAULT-SHARE-IMAGE-URL",
         "tags":  [
-                     "networking",
-                     "cloud",
-                     "blog"
-                 ],
+            "networking",
+            "cloud",
+            "blog"
+        ],
         "addedAt":  "2026-12-03T10:59:35.916Z"
     },
     {
         "id":  "post-12bb348a",
         "url":  "https://www.mltut.com/best-certifications-for-machine-learning/",
         "group":  "MLTut",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "7 Best Certifications for Machine Learning You Must Know in 2026",
         "snippet":  "Are you looking for the Best Certifications for Machine Learning? If yes, this article is for you. In this article, I listed the 7 Best Certifications for Machine Learning. So, give a few minutes to this article and find the Best Certifications for Machine Learning for you.",
         "image":  "https://www.mltut.com/wp-content/uploads/2022/12/Best-Certifications-for-Machine-Learning.jpg",
         "tags":  [
-                     "machine-learning",
-                     "certifications"
-                 ],
+            "machine-learning",
+            "certifications"
+        ],
         "addedAt":  "2026-12-03T10:59:37.090Z"
     },
     {
@@ -804,9 +804,9 @@
         "snippet":  "ASP.NET Core provides great extension points for handling OpenID Connect error events. This blog looks at implementing error handling in an ASP.NET Core application implemented using ASP.NET Core I…",
         "image":  "https://damienbod.com/wp-content/uploads/2025/05/oidc-confidential-pkce-flow-drawio.png",
         "tags":  [
-                     "dotnet",
-                     "oidc"
-                 ],
+            "dotnet",
+            "oidc"
+        ],
         "addedAt":  "2026-12-03T10:59:37.401Z"
     },
     {
@@ -818,9 +818,9 @@
         "snippet":  "Learn URL Shortening System Design. This guide covers architecture, common pitfalls, performance tuning, and key components like caching, databases, and analytics.",
         "image":  "https://javatechonline.com/wp-content/uploads/2025/06/url_shortening_system_architecture-1.jpg",
         "tags":  [
-                     "system-design",
-                     "url-shortener"
-                 ],
+            "system-design",
+            "url-shortener"
+        ],
         "addedAt":  "2026-12-03T10:59:45.487Z"
     },
     {
@@ -832,10 +832,10 @@
         "snippet":  "Link to my full course with a discount: https://felipe-gavilan.azurewebsites.net/api/Redireccion?curso=entity-framework-core-engGet my Udemy courses with a d...",
         "image":  "https://i.ytimg.com/vi/7Unev4jJn_k/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "ef-core",
-                     "video"
-                 ],
+            "dotnet",
+            "ef-core",
+            "video"
+        ],
         "addedAt":  "2026-12-03T10:59:49.048Z"
     },
     {
@@ -847,9 +847,9 @@
         "snippet":  "A rundown of 15 microservices patterns that junior and senior developers should know.",
         "image":  "",
         "tags":  [
-                     "microservices",
-                     "patterns"
-                 ],
+            "microservices",
+            "patterns"
+        ],
         "addedAt":  "2026-12-03T10:59:57.133Z"
     },
     {
@@ -861,10 +861,10 @@
         "snippet":  "Are you ready to level up your .NET backend skills? In this video, I’ll introduce gRPC in C#, guide you through setting it up in an ASP.NET Core project, and...",
         "image":  "https://i.ytimg.com/vi/rqw64TVQ6Bo/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "grpc",
-                     "video"
-                 ],
+            "dotnet",
+            "grpc",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:00:00.738Z"
     },
     {
@@ -872,13 +872,13 @@
         "url":  "https://javatechonline.com/social-media-feed-system-design/",
         "group":  "JavaTechOnline",
         "category":  "System Design",
-        "title":  "Social Media Feed System Design - Architecture, Algorithms \u0026 Best Practices",
+        "title":  "Social Media Feed System Design - Architecture, Algorithms & Best Practices",
         "snippet":  "Learn a scalable and efficient social media feed system design. Explore key components, architecture, ranking algorithms, caching, and real-time updates.",
         "image":  "https://javatechonline.com/wp-content/uploads/2025/06/social_media_feed_system_design-1.jpg",
         "tags":  [
-                     "system-design",
-                     "feeds"
-                 ],
+            "system-design",
+            "feeds"
+        ],
         "addedAt":  "2026-12-03T11:00:01.789Z"
     },
     {
@@ -890,9 +890,9 @@
         "snippet":  "A complete guide on How To Design An E-commerce System, scale, and secure e-commerce system covering cart, payments, inventory, checkout, and microservice patterns.",
         "image":  "https://javatechonline.com/wp-content/uploads/2025/06/E-commerce_system_architecture-1.jpg",
         "tags":  [
-                     "system-design",
-                     "e-commerce"
-                 ],
+            "system-design",
+            "e-commerce"
+        ],
         "addedAt":  "2026-12-03T11:00:09.872Z"
     },
     {
@@ -901,12 +901,12 @@
         "group":  "JavaTechOnline",
         "category":  "System Design",
         "title":  "System Design Practice Set For Beginners - Solved MCQs Quizzes",
-        "snippet":  "Solve System Design Practice Set for beginners with answers \u0026 detailed explanations. Boost interview prep \u0026 understand architecture fundamentals easily.",
+        "snippet":  "Solve System Design Practice Set for beginners with answers & detailed explanations. Boost interview prep & understand architecture fundamentals easily.",
         "image":  "https://javatechonline.com/wp-content/uploads/2025/08/MCQ_System_Design_Beginner-1.jpg",
         "tags":  [
-                     "system-design",
-                     "quiz"
-                 ],
+            "system-design",
+            "quiz"
+        ],
         "addedAt":  "2026-12-03T11:00:13.033Z"
     },
     {
@@ -918,10 +918,10 @@
         "snippet":  "Contribute to microsoft/lets-learn-mcp-csharp development by creating an account on GitHub.",
         "image":  "https://opengraph.githubassets.com/9ff15da9f24560f192476882ae4c3e850ceb07af614ea996a78991fe01f944ed/microsoft/lets-learn-mcp-csharp",
         "tags":  [
-                     "mcp",
-                     "dotnet",
-                     "github"
-                 ],
+            "mcp",
+            "dotnet",
+            "github"
+        ],
         "addedAt":  "2026-12-03T11:00:14.028Z"
     },
     {
@@ -933,10 +933,10 @@
         "snippet":  "#microservices #designpatterns #java In today’s video, we’re going to talk about something every software architect and developer needs to know: the top 7 mi...",
         "image":  "https://i.ytimg.com/vi/Ii4PJTkORcU/maxresdefault.jpg",
         "tags":  [
-                     "microservices",
-                     "patterns",
-                     "video"
-                 ],
+            "microservices",
+            "patterns",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:00:14.968Z"
     },
     {
@@ -945,155 +945,155 @@
         "group":  "freeCodeCamp",
         "category":  "Security",
         "title":  "How to Implement Zero-Trust Authentication in Your Web Apps",
-        "snippet":  "Your biggest security problem might be inside your own network. Hackers don\u0027t break in anymore - they just log in with stolen passwords. Old security systems trusted anyone who got inside the network. But now there\u0027s no clear \"inside\" or \"outside.\" P...",
+        "snippet":  "Your biggest security problem might be inside your own network. Hackers don't break in anymore - they just log in with stolen passwords. Old security systems trusted anyone who got inside the network. But now there's no clear \"inside\" or \"outside.\" P...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1754503273007/1b04e262-05de-4fac-be47-56c01eb44446.png",
         "tags":  [
-                     "zero-trust",
-                     "auth"
-                 ],
+            "zero-trust",
+            "auth"
+        ],
         "addedAt":  "2026-12-03T11:00:15.319Z"
     },
     {
         "id":  "post-0953e9c8",
         "url":  "https://www.youtube.com/watch?v=NXHG0ozjI0E",
         "group":  "YouTube",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "GitHub Actions CI/CD Tutorial | Matrix configuration",
         "snippet":  "In this video, we take a deeper look at advanced GitHub Actions matrix configuration and how you can fine-tune your workflows for more control and efficiency...",
         "image":  "https://i.ytimg.com/vi/NXHG0ozjI0E/maxresdefault.jpg",
         "tags":  [
-                     "github-actions",
-                     "ci-cd",
-                     "video"
-                 ],
+            "github-actions",
+            "ci-cd",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:00:16.285Z"
     },
     {
         "id":  "post-cb214325",
         "url":  "https://www.youtube.com/watch?v=N9cPz8Nl5b4",
         "group":  "YouTube",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "What is Kubernetes | Kubernetes architecture explained in 8 mins",
         "snippet":  "In this video, we introduce Kubernetes and break down exactly how it works behind the scenes. You’ll learn what Kubernetes is, why it’s used, and how its arc...",
         "image":  "https://i.ytimg.com/vi/N9cPz8Nl5b4/maxresdefault.jpg",
         "tags":  [
-                     "kubernetes",
-                     "video"
-                 ],
+            "kubernetes",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:00:17.171Z"
     },
     {
         "id":  "post-6b3ff4a4",
         "url":  "https://ai.plainenglish.io/the-mathematics-of-gpt-emergence-why-ai-gets-smart-suddenly-cd3c9f493cf1",
         "group":  "AI in Plain English",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "The Mathematics of GPT Emergence: Why AI Gets Smart Suddenly",
         "snippet":  "Understanding phase transitions in large language models through statistical mechanics",
         "image":  "https://miro.medium.com/v2/resize:fit:1000/1*lefZAMni31Krh6ou7WaCMg.png",
         "tags":  [
-                     "llm",
-                     "research"
-                 ],
+            "llm",
+            "research"
+        ],
         "addedAt":  "2026-12-03T11:00:19.351Z"
     },
     {
         "id":  "post-59ab5483",
         "url":  "https://www.freecodecamp.org/news/build-a-semantic-book-recommender-using-an-llm-and-python/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Build a Semantic Book Recommender Using an LLM and Python",
         "snippet":  "Finding your next favorite book can be a challenge, but what if you could build a smart system that recommends books tailored to your interests? With the power of large language models (LLMs) and Python, you can create an intelligent book recommendat...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1738189159544/c76e8b2c-46c2-4efd-9f4c-9891702a21b8.png",
         "tags":  [
-                     "llm",
-                     "python",
-                     "embeddings"
-                 ],
+            "llm",
+            "python",
+            "embeddings"
+        ],
         "addedAt":  "2026-12-03T11:09:31.711Z"
     },
     {
         "id":  "post-d402d160",
         "url":  "https://www.freecodecamp.org/news/the-clean-code-handbook/",
         "group":  "freeCodeCamp",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "The Clean Code Handbook: How to Write Better Code for Agile Software Development",
         "snippet":  "Building scalable software applications requires writing clean code that’s so simple that any dev can understand it. In this article, I’ll explain and demonstrate what clean code is. Then I’ll share my favorite clean code patterns for building modern...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1738170236859/edacf21e-7180-4f65-9e7e-f7cf95b4f9d8.png",
         "tags":  [
-                     "clean-code",
-                     "best-practices"
-                 ],
+            "clean-code",
+            "best-practices"
+        ],
         "addedAt":  "2026-12-03T11:09:32.169Z"
     },
     {
         "id":  "post-18135fc8",
         "url":  "https://www.kdnuggets.com/7-steps-to-build-a-simple-rag-system-from-scratch",
         "group":  "KDnuggets",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "7 Steps to Build a Simple RAG System from Scratch",
         "snippet":  "This step-by-step tutorial walks you through building your own RAG system.",
         "image":  "https://www.kdnuggets.com/wp-content/uploads/7-Steps-to-Build-a-Simple-RAG-System-from-Scratch.png",
         "tags":  [
-                     "rag",
-                     "llm"
-                 ],
+            "rag",
+            "llm"
+        ],
         "addedAt":  "2026-12-03T11:09:32.544Z"
     },
     {
         "id":  "post-47d84ed0",
         "url":  "https://www.kdnuggets.com/5-fun-nlp-projects-for-absolute-beginners",
         "group":  "KDnuggets",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "5 Fun NLP Projects for Absolute Beginners",
         "snippet":  "Hands-on projects to help beginners understand how machines read, understand, generate, and translate human language.",
         "image":  "https://www.kdnuggets.com/wp-content/uploads/5-Fun-NLP-Projects-for-Absolute-Beginners.png",
         "tags":  [
-                     "nlp",
-                     "projects"
-                 ],
+            "nlp",
+            "projects"
+        ],
         "addedAt":  "2026-12-03T11:09:32.830Z"
     },
     {
         "id":  "post-79b79062",
         "url":  "https://www.freecodecamp.org/news/how-to-get-started-with-pocketbase-build-a-lightweight-backend-in-minutes/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "How to Get Started with PocketBase: Build a Lightweight Backend in Minutes",
         "snippet":  "If you’re a developer looking for a simple, fast, and self-hosted backend, PocketBase might be exactly what you need. It’s an open-source backend written in Go that lets you set up a complete backend with database, authentication, file storage, and r...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1763143867523/1a4c8cd4-629f-4dd7-8a82-5b6d0d34d90e.png",
         "tags":  [
-                     "pocketbase",
-                     "go",
-                     "backend"
-                 ],
+            "pocketbase",
+            "go",
+            "backend"
+        ],
         "addedAt":  "2026-12-03T11:09:33.196Z"
     },
     {
         "id":  "post-9cdd7d42",
         "url":  "https://machinelearningmastery.com/mastering-json-prompting-for-llms/",
         "group":  "MachineLearningMastery",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Mastering JSON Prompting for LLMs",
         "snippet":  "Learn how to control LLM outputs using JSON prompting with schema design, Python implementation, and validation patterns.",
         "image":  "https://machinelearningmastery.com/wp-content/uploads/2025/11/mlm-chugani-mastering-json-prompting-llms-feature-1024x683.png",
         "tags":  [
-                     "llm",
-                     "prompting"
-                 ],
+            "llm",
+            "prompting"
+        ],
         "addedAt":  "2026-12-03T11:09:33.545Z"
     },
     {
         "id":  "post-770bc3d7",
         "url":  "https://www.freecodecamp.org/news/a-game-developers-guide-to-understanding-screen-resolution/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
-        "title":  "A Game Developer\u0027s Guide to Understanding Screen Resolution",
+        "category":  "Web & Frontend",
+        "title":  "A Game Developer's Guide to Understanding Screen Resolution",
         "snippet":  "Every game developer obsesses over performance, textures, and frame rates, but resolution is the quiet foundation that makes or breaks visual quality.  Whether you are building a pixel-art indie game or a high-fidelity 3D world, understanding how res...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1763567809746/3fb2c926-9602-4765-9ef4-5ea565e0e148.png",
         "tags":  [
-                     "game-dev",
-                     "graphics"
-                 ],
+            "game-dev",
+            "graphics"
+        ],
         "addedAt":  "2026-12-03T11:09:33.867Z"
     },
     {
@@ -1102,13 +1102,13 @@
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
         "title":  "Learn LangGraph and Build Conversational AI with Python",
-        "snippet":  "If you\u0027re building conversational AI and tired of messy logic or hard-to-scale workflows, LangGraph makes it easier. It uses graphs to manage dialogue flow, so your bots stay organized even as they get more complex. Great for anything from support ag...",
+        "snippet":  "If you're building conversational AI and tired of messy logic or hard-to-scale workflows, LangGraph makes it easier. It uses graphs to manage dialogue flow, so your bots stay organized even as they get more complex. Great for anything from support ag...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1747755679385/a984244e-b0a8-4431-8090-75db806e9616.png",
         "tags":  [
-                     "langgraph",
-                     "python",
-                     "ai-agents"
-                 ],
+            "langgraph",
+            "python",
+            "ai-agents"
+        ],
         "addedAt":  "2026-12-03T11:09:34.514Z"
     },
     {
@@ -1120,9 +1120,9 @@
         "snippet":  "13 system design concepts with comparison tables and 6 worked scenarios: load balancing, caching, databases, queues, CAP theorem and Spring tools.",
         "image":  "https://javatechonline.com/wp-content/uploads/2025/05/system-design-concepts-principle-Infographic.jpg",
         "tags":  [
-                     "system-design",
-                     "fundamentals"
-                 ],
+            "system-design",
+            "fundamentals"
+        ],
         "addedAt":  "2026-12-03T11:09:35.599Z"
     },
     {
@@ -1134,54 +1134,54 @@
         "snippet":  "These days, cyberattacks are growing concerns that everyone on a development team should be aware of. This means that if you’re a developer, you should learn some basic cybersecurity skills. After all, cyber attackers are typically developers themsel...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1739382570620/c4a57662-4275-4deb-92c1-6ec560d6c30a.png",
         "tags":  [
-                     "frontend",
-                     "web-security"
-                 ],
+            "frontend",
+            "web-security"
+        ],
         "addedAt":  "2026-12-03T11:09:36.166Z"
     },
     {
         "id":  "post-f975f523",
         "url":  "https://www.freecodecamp.org/news/how-to-set-up-cuda-and-wsl2-for-windows-11-including-pytorch-and-tensorflow-gpu/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Set Up CUDA and WSL2 for Windows 11 (including PyTorch and TensorFlow GPU)",
         "snippet":  "If you’re working on complex Machine Learning projects, you’ll need a good Graphics Processing Unit (or GPU) to power everything. And Nvidia is a popular option these days, as it has great compatibility and widespread support. If you’re new to Machin...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1764786287487/f0c28401-ce77-4873-b238-59fc6b737ce7.png",
         "tags":  [
-                     "cuda",
-                     "wsl2",
-                     "pytorch",
-                     "gpu"
-                 ],
+            "cuda",
+            "wsl2",
+            "pytorch",
+            "gpu"
+        ],
         "addedAt":  "2026-12-03T11:09:36.571Z"
     },
     {
         "id":  "post-a19c2507",
         "url":  "https://www.docker.com/blog/docker-model-runner-vllm-ministral-deepseek/",
         "group":  "Docker Blog",
-        "category":  "LLMs \u0026 ML",
-        "title":  "vLLM 0.12, Ministral 3 \u0026 DeepSeek-V3.2 in Docker Model Runner",
+        "category":  "LLMs & ML",
+        "title":  "vLLM 0.12, Ministral 3 & DeepSeek-V3.2 in Docker Model Runner",
         "snippet":  "Run Ministral 3 and DeepSeek-V3.2 on Docker Model Runner with vLLM 0.12. Test-drive the latest open-weights models as soon as they’re released.",
         "image":  "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
         "tags":  [
-                     "docker",
-                     "vllm",
-                     "local-llm"
-                 ],
+            "docker",
+            "vllm",
+            "local-llm"
+        ],
         "addedAt":  "2026-12-03T11:09:36.855Z"
     },
     {
         "id":  "post-9d0a874f",
         "url":  "https://www.freecodecamp.org/news/pass-the-github-actions-certification-exam/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "Pass the GitHub Actions Certification Exam",
         "snippet":  "GitHub recently launched a GitHub Actions certification exam. And we just released a course on the freeCodeCamp.org YouTube channel that will prepare you to pass this exam. This course is ideal for developers, DevOps professionals, and anyone interes...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1715178541029/2c95f59d-572a-4ae2-9b50-6be808b7e92e.png",
         "tags":  [
-                     "github-actions",
-                     "certifications"
-                 ],
+            "github-actions",
+            "certifications"
+        ],
         "addedAt":  "2026-12-03T11:09:37.269Z"
     },
     {
@@ -1193,10 +1193,10 @@
         "snippet":  "Try the Docker MCP Catalog here for FREE: The brand-new Docker MCP Toolkit just changed the entire MCP game. One-click installs. Zero config headaches. Fully...",
         "image":  "https://i.ytimg.com/vi/ButAp5rF69E/maxresdefault.jpg",
         "tags":  [
-                     "mcp",
-                     "ai-coding",
-                     "video"
-                 ],
+            "mcp",
+            "ai-coding",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:09:38.440Z"
     },
     {
@@ -1204,43 +1204,43 @@
         "url":  "https://www.youtube.com/watch?v=s96JeuuwLzc",
         "group":  "YouTube",
         "category":  "Automation",
-        "title":  "I\u0027ll never use n8n the same......",
+        "title":  "I'll never use n8n the same......",
         "snippet":  "Get 67% OFF Hostinger’s n8n self-hosting AND an extra 10% OFF with code NETWORKCHUCK: https://hostinger.com/ncn8nN8n just got stupid powerful. In this video,...",
         "image":  "https://i.ytimg.com/vi/s96JeuuwLzc/maxresdefault.jpg",
         "tags":  [
-                     "n8n",
-                     "automation",
-                     "video"
-                 ],
+            "n8n",
+            "automation",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:09:39.355Z"
     },
     {
         "id":  "post-b89291c4",
         "url":  "https://www.freecodecamp.org/news/how-to-use-the-polars-library-in-python-for-data-analysis/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "How to Use the Polars Library in Python for Data Analysis",
         "snippet":  "In this article, I’ll give you a beginner-friendly introduction to the Polars library in Python. Polars is an open-source library, originally written in Rust, which makes data wrangling easier in Python. The syntax of Polars is very similar to Pandas...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1765325732081/94ab547b-fdaf-41bb-ae60-ad03be31211a.png",
         "tags":  [
-                     "python",
-                     "polars",
-                     "data-analysis"
-                 ],
+            "python",
+            "polars",
+            "data-analysis"
+        ],
         "addedAt":  "2026-12-03T11:09:39.796Z"
     },
     {
         "id":  "post-16ea3886",
         "url":  "https://www.freecodecamp.org/news/how-to-build-a-machine-learning-system-on-serverless-architecture/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Build a Machine Learning System on Serverless Architecture",
         "snippet":  "Let’s say you’ve built a fantastic machine learning model that performs beautifully in notebooks. But a model isn’t truly valuable until it’s in production, serving real users and solving real problems. In this article, you’ll learn how to ship a pro...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1756225357023/04572f1b-b9a7-43e0-aabc-2842faa2703f.png",
         "tags":  [
-                     "machine-learning",
-                     "serverless"
-                 ],
+            "machine-learning",
+            "serverless"
+        ],
         "addedAt":  "2026-12-03T11:09:40.174Z"
     },
     {
@@ -1248,43 +1248,43 @@
         "url":  "https://www.telerik.com/blogs/designing-microservices-architectural-practical-approach",
         "group":  "Telerik Blogs",
         "category":  "System Design",
-        "title":  "Designing Microservices: Architectural \u0026 Practical Approach",
+        "title":  "Designing Microservices: Architectural & Practical Approach",
         "snippet":  "Explore microservices from an architectural perspective and learn how to build a feedback microservice in ASP.NET Core.",
         "image":  "https://www.telerik.com/sfimages/default-source/blogs/templates/aspnet-coret2-dark-social-sharing-image-1200x628.png?sfvrsn=60bad2ab_2",
         "tags":  [
-                     "microservices",
-                     "architecture"
-                 ],
+            "microservices",
+            "architecture"
+        ],
         "addedAt":  "2026-12-03T11:09:40.765Z"
     },
     {
         "id":  "post-55893573",
         "url":  "https://www.freecodecamp.org/news/how-webgl-and-threejs-power-interactive-online-stores/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "How WebGL and Three.js Power Interactive Online Stores",
         "snippet":  "When online shopping first took off, product pages were built around a few static images and maybe a zoom feature. That was enough back then. But today’s customers expect far more. They want to spin a sneaker around, preview a sofa in their living ro...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1756138909378/69cae8fe-9a57-4036-817a-fde4e6a19f3b.png",
         "tags":  [
-                     "webgl",
-                     "threejs",
-                     "e-commerce"
-                 ],
+            "webgl",
+            "threejs",
+            "e-commerce"
+        ],
         "addedAt":  "2026-12-03T11:09:41.146Z"
     },
     {
         "id":  "post-894910ca",
         "url":  "https://www.youtube.com/watch?v=HB6ixB_bf84",
         "group":  "YouTube",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "Top 10 RabbitMQ Interview Questions and Answers",
         "snippet":  "Here are 10 common RabbitMQ interview questions and answers covering core concepts, reliability, and practical use cases.Here are the interview questions pre...",
         "image":  "https://i.ytimg.com/vi/HB6ixB_bf84/maxresdefault.jpg",
         "tags":  [
-                     "rabbitmq",
-                     "interviews",
-                     "video"
-                 ],
+            "rabbitmq",
+            "interviews",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:09:42.041Z"
     },
     {
@@ -1293,145 +1293,145 @@
         "group":  "YouTube",
         "category":  ".NET",
         "title":  "Feature Flags in ASP.NET Core - Ship Code Without Fear",
-        "snippet":  "Learn how to use Feature Management in ASP.NET Core to control your application\u0027s functionality without redeploying code!In this tutorial, we explore the Mic...",
+        "snippet":  "Learn how to use Feature Management in ASP.NET Core to control your application's functionality without redeploying code!In this tutorial, we explore the Mic...",
         "image":  "https://i.ytimg.com/vi/gJpLyjWeSkk/maxresdefault.jpg",
         "tags":  [
-                     "dotnet",
-                     "feature-flags",
-                     "video"
-                 ],
+            "dotnet",
+            "feature-flags",
+            "video"
+        ],
         "addedAt":  "2026-12-03T11:09:43.047Z"
     },
     {
         "id":  "post-d373a9ba",
         "url":  "https://www.freecodecamp.org/news/master-api-testing-with-postman/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "Master API Testing with Postman",
-        "snippet":  "If you\u0027ve been hunting for a comprehensive course that dives deep into the world of API testing and automation, your search ends here. We just posted a new course on the freeCodeCamp.org YouTube channel that will teach you how to use Postman to write...",
+        "snippet":  "If you've been hunting for a comprehensive course that dives deep into the world of API testing and automation, your search ends here. We just posted a new course on the freeCodeCamp.org YouTube channel that will teach you how to use Postman to write...",
         "image":  "https://www.freecodecamp.org/news/content/images/2023/07/postman.png",
         "tags":  [
-                     "postman",
-                     "api-testing"
-                 ],
+            "postman",
+            "api-testing"
+        ],
         "addedAt":  "2026-12-03T11:09:43.411Z"
     },
     {
         "id":  "post-7a5ce2fb",
         "url":  "https://www.freecodecamp.org/news/how-to-build-a-local-first-cli-financial-tracker-with-rust/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "How to Build a Local-First CLI Financial Tracker with Rust [Full Handbook]",
         "snippet":  "Most financial apps store your sensitive data on remote servers. This requires you to trust a company with your records and rely on their service staying online. But if you build a local-first application, you can keep your data on your own machine i...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1767998415383/82c48f39-cd5e-4f66-af83-2b65bafccd65.png",
         "tags":  [
-                     "rust",
-                     "cli",
-                     "local-first"
-                 ],
+            "rust",
+            "cli",
+            "local-first"
+        ],
         "addedAt":  "2026-12-03T11:09:43.866Z"
     },
     {
         "id":  "post-64382ef5",
         "url":  "https://www.freecodecamp.org/news/how-to-build-an-in-memory-rate-limiter-in-nextjs/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "How to Build an In-Memory Rate Limiter in Next.js",
         "snippet":  "An API rate limiter is a server-side component of a web service that limits the number of API requests a client can make to an endpoint within a period of time. For example, X (formerly known as Twitt",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1767981990510/95306973-8c9a-435b-936e-ae5476f600de.png",
         "tags":  [
-                     "nextjs",
-                     "rate-limiting"
-                 ],
+            "nextjs",
+            "rate-limiting"
+        ],
         "addedAt":  "2026-12-03T11:09:44.195Z"
     },
     {
         "id":  "post-f5f4e95f",
         "url":  "https://www.freecodecamp.org/news/master-multimodal-data-analysis-with-llms-and-python/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Master Multimodal Data Analysis with LLMs and Python",
         "snippet":  "Large Language Models (LLMs) can be super helpful for advanced data analysis. We just published a new course on the freeCodeCamp.org YouTube channel that will teach you all about multimodal data analysis using LLMs and Python. This course will teach ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1725485224418/61b7501f-11c6-4ba2-9864-d09d4e4ce37c.png",
         "tags":  [
-                     "llm",
-                     "python",
-                     "data-analysis"
-                 ],
+            "llm",
+            "python",
+            "data-analysis"
+        ],
         "addedAt":  "2026-12-03T12:33:28.909Z"
     },
     {
         "id":  "post-dfaaf5c0",
         "url":  "https://www.youtube.com/watch?v=JQCEIMYAThE",
         "group":  "YouTube",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "Top 15 Docker Interview Questions | Beginners to Experienced",
         "snippet":  "Docker interview questions and answers. Top Docker interview questions. Docker interview questions for freshers. Docker interview questions for experienced. ...",
         "image":  "https://i.ytimg.com/vi/JQCEIMYAThE/maxresdefault.jpg",
         "tags":  [
-                     "docker",
-                     "interviews",
-                     "video"
-                 ],
+            "docker",
+            "interviews",
+            "video"
+        ],
         "addedAt":  "2026-12-03T12:33:29.818Z"
     },
     {
         "id":  "post-7d03134d",
         "url":  "https://www.freecodecamp.org/news/how-to-manage-blue-green-deployments-on-aws-ecs-with-database-migrations/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "How to Manage Blue-Green Deployments on AWS ECS with Database Migrations",
         "snippet":  "Blue-green deployments are celebrated for enabling zero-downtime releases and instant rollbacks. You deploy your new version (green) alongside the current one (blue), switch traffic over, and if something goes wrong, you switch back. Simple, right? N...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1768497873258/be1ce2a3-c95f-488e-913a-a772007a0d2a.png",
         "tags":  [
-                     "aws",
-                     "ecs",
-                     "deployments"
-                 ],
+            "aws",
+            "ecs",
+            "deployments"
+        ],
         "addedAt":  "2026-12-03T12:33:30.217Z"
     },
     {
         "id":  "post-35242971",
         "url":  "https://www.freecodecamp.org/news/build-a-payroll-system-with-express-and-monnify-using-background-jobs/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "How to Build a Payroll System with Express and Monnify Using Background Jobs",
-        "snippet":  "Processing payroll payments is an important operation for any business. When you need to pay employees simultaneously, you can\u0027t afford to have your server hang, get blocking errors, or timeout while waiting for each payment to complete. Building a p...",
+        "snippet":  "Processing payroll payments is an important operation for any business. When you need to pay employees simultaneously, you can't afford to have your server hang, get blocking errors, or timeout while waiting for each payment to complete. Building a p...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1768414407566/4384def7-fdc2-4274-888d-d5bd5bd5549b.png",
         "tags":  [
-                     "nodejs",
-                     "express",
-                     "background-jobs"
-                 ],
+            "nodejs",
+            "express",
+            "background-jobs"
+        ],
         "addedAt":  "2026-12-03T12:33:30.753Z"
     },
     {
         "id":  "post-213aae9f",
         "url":  "https://www.freecodecamp.org/news/unit-testing-in-go-a-beginners-guide/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
-        "title":  "Unit Testing in Go - A Beginner\u0027s Guide",
-        "snippet":  "If you\u0027re learning Go and you’re already familiar with the idea of unit testing, the main challenge is usually not why to test, but how to test in Go. Go takes a deliberately minimal approach to testing. There are no built-in assertions, no annotatio...",
+        "category":  "Backend & Databases",
+        "title":  "Unit Testing in Go - A Beginner's Guide",
+        "snippet":  "If you're learning Go and you’re already familiar with the idea of unit testing, the main challenge is usually not why to test, but how to test in Go. Go takes a deliberately minimal approach to testing. There are no built-in assertions, no annotatio...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1768240528981/73c9c9f6-4942-4c39-9e62-87f540fd2233.png",
         "tags":  [
-                     "go",
-                     "testing"
-                 ],
+            "go",
+            "testing"
+        ],
         "addedAt":  "2026-12-03T12:33:31.206Z"
     },
     {
         "id":  "post-dd566ad1",
         "url":  "https://www.freecodecamp.org/news/host-llms-locally-in-docker-on-azure/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Host Local LLMs in a Docker Container on Azure",
-        "snippet":  "Have you ever run into a situation where you want to test some local AI models, but your computer doesn\u0027t have enough specs to run them? Or maybe you just don\u0027t like bloating your computer with a ton of AI models? You\u0027re not alone in this. I’ve faced...",
+        "snippet":  "Have you ever run into a situation where you want to test some local AI models, but your computer doesn't have enough specs to run them? Or maybe you just don't like bloating your computer with a ton of AI models? You're not alone in this. I’ve faced...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1743005422195/56c65ac2-7a0d-4bd6-b969-a4c02eb3c42e.png",
         "tags":  [
-                     "local-llm",
-                     "docker",
-                     "azure"
-                 ],
+            "local-llm",
+            "docker",
+            "azure"
+        ],
         "addedAt":  "2026-12-03T12:33:31.682Z"
     },
     {
@@ -1443,99 +1443,99 @@
         "snippet":  "OAuth 2.0 is an industry-standard authorization framework that allows third-party apps access user data on another service (like Google or Facebook) without sharing passwords. Instead, it uses temporary, limited-scope access tokens for delegated acce...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1767719400244/396c143c-d21a-409a-b315-6b58d120b44c.png",
         "tags":  [
-                     "oauth",
-                     "auth"
-                 ],
+            "oauth",
+            "auth"
+        ],
         "addedAt":  "2026-12-03T12:33:32.146Z"
     },
     {
         "id":  "post-624c3c76",
         "url":  "https://www.freecodecamp.org/news/build-your-own-kubernetes-operators-with-go-and-kubebuilder/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "Build Your Own Kubernetes Operators with Go and Kubebuilder",
         "snippet":  "We just posted a Kubernetes Operator course on the freeCodeCamp.org YouTube channel. You will learn how to extend Kubernetes by building your own custom operators and controllers from scratch. You’ll go beyond simply using Kubernetes and start treati...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1768499578905/0f42cb04-c790-4f52-bf66-bcfe91a0ce79.jpeg",
         "tags":  [
-                     "kubernetes",
-                     "go",
-                     "operators"
-                 ],
+            "kubernetes",
+            "go",
+            "operators"
+        ],
         "addedAt":  "2026-12-03T12:33:32.557Z"
     },
     {
         "id":  "post-9d309900",
         "url":  "https://bytebytego.com/",
         "group":  "ByteByteGo",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "ByteByteGo | Technical Interview Prep",
         "snippet":  "Ace Every Stage of Your Next Technical Interview",
         "image":  "https://bytebytego.com/social2.png",
         "tags":  [
-                     "system-design",
-                     "interviews",
-                     "resources"
-                 ],
+            "system-design",
+            "interviews",
+            "resources"
+        ],
         "addedAt":  "2026-12-03T12:33:33.130Z"
     },
     {
         "id":  "post-a111e55d",
         "url":  "https://www.freecodecamp.org/news/build-a-rate-limiter-with-redis-and-python/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "How to Build a Rate Limiter with Redis and Python to Scale Your Apps",
-        "snippet":  "If you\u0027ve ever built a web application, you know that without a proper mechanism to control traffic, your application can become overwhelmed, leading to slow response times, server crashes, and a poor user experience. Even worse, it can leave you vul...",
+        "snippet":  "If you've ever built a web application, you know that without a proper mechanism to control traffic, your application can become overwhelmed, leading to slow response times, server crashes, and a poor user experience. Even worse, it can leave you vul...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1759503803144/4d974610-95dc-4db8-989a-0d705dc4d431.png",
         "tags":  [
-                     "redis",
-                     "python",
-                     "rate-limiting"
-                 ],
+            "redis",
+            "python",
+            "rate-limiting"
+        ],
         "addedAt":  "2026-12-03T12:33:33.623Z"
     },
     {
         "id":  "post-1fe9d248",
         "url":  "https://blogs.windows.com/windowsdeveloper/2026/01/22/announcing-winapp-the-windows-app-development-cli/",
         "group":  "Windows Developer Blog",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "Announcing winapp, the Windows App Development CLI",
         "snippet":  "We are excited to announce the public preview of the Windows App Development CLI (winapp), a new open-source c",
         "image":  "https://blogs.windows.com/wp-content/uploads/sites/3/2026/01/winapp.png",
         "tags":  [
-                     "windows",
-                     "cli",
-                     "tooling"
-                 ],
+            "windows",
+            "cli",
+            "tooling"
+        ],
         "addedAt":  "2026-12-03T12:33:34.630Z"
     },
     {
         "id":  "post-a532e950",
         "url":  "https://www.freecodecamp.org/news/how-to-use-github-from-the-command-line/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "What is the GitHub CLI? How to Use GitHub from the Command Line",
         "snippet":  "The GitHub CLI (Command Line Interface) is a powerful tool developed by GitHub that allows developers to interact with GitHub directly from the terminal. It provides a simple way to perform many GitHub tasks without leaving the command line interface...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1758905411969/b1506cff-650a-4098-bd70-e8bb3b0bcb9a.png",
         "tags":  [
-                     "github",
-                     "cli"
-                 ],
+            "github",
+            "cli"
+        ],
         "addedAt":  "2026-12-03T12:33:35.063Z"
     },
     {
         "id":  "post-48e078af",
         "url":  "https://www.freecodecamp.org/news/set-up-a-home-vpn-using-tailscale-on-a-raspberry-pi/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "How to Set Up a Home VPN Using Tailscale on a Raspberry Pi",
         "snippet":  "In this article, you’ll learn how to set up a VPN which you can host on a Raspberry Pi. I am a fan of Raspberry Pis because these small form factor computers are a favourite tool for tinkerers, like me. This VPN will allow you to access your home net...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1743175949441/1a8c4705-556c-4a1f-899a-9ac8e968fdc3.png",
         "tags":  [
-                     "tailscale",
-                     "vpn",
-                     "raspberry-pi",
-                     "home-lab"
-                 ],
+            "tailscale",
+            "vpn",
+            "raspberry-pi",
+            "home-lab"
+        ],
         "addedAt":  "2026-12-03T12:33:35.460Z"
     },
     {
@@ -1547,9 +1547,9 @@
         "snippet":  "Wireshark is an open-source tool widely regarded as the gold standard for network packet analysis. It allows you to capture live network traffic or inspect pre-recorded capture files, breaking down the data into individual packets for detailed examin...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1743684532493/cc26aa99-fc7a-4b47-ab16-60dac77561fd.png",
         "tags":  [
-                     "wireshark",
-                     "networking"
-                 ],
+            "wireshark",
+            "networking"
+        ],
         "addedAt":  "2026-12-03T12:33:36.084Z"
     },
     {
@@ -1558,27 +1558,27 @@
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
         "title":  "How to Build an AI Coding Agent with Python and Gemini",
-        "snippet":  "In this handbook, you\u0027ll build a basic version of Claude Code using Google\u0027s free Gemini API. If you\u0027ve ever used Cursor or Claude Code as an \"agentic\" AI code editor, then you should be familiar with what we\u0027ll be building here. As long as you have ...",
+        "snippet":  "In this handbook, you'll build a basic version of Claude Code using Google's free Gemini API. If you've ever used Cursor or Claude Code as an \"agentic\" AI code editor, then you should be familiar with what we'll be building here. As long as you have ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1759418643581/2470669e-8592-463e-8b4c-55eace8dd80a.png",
         "tags":  [
-                     "ai-agents",
-                     "python",
-                     "gemini"
-                 ],
+            "ai-agents",
+            "python",
+            "gemini"
+        ],
         "addedAt":  "2026-12-03T12:33:36.477Z"
     },
     {
         "id":  "post-94212ce0",
         "url":  "https://www.freecodecamp.org/news/how-to-fix-cross-origin-errors/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "How to Fix Cross-Origin Errors — CORS Error Explained",
         "snippet":  "In this article, you’ll learn about an important concept: Cross-Origin Resource Sharing (CORS) policy. As a developer, you might encounter a situation where a client request to the server fails, and the browser displays a red error like \"CORS policy ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1759324719020/8c59e405-107b-4e45-acab-c61cbf353d0b.png",
         "tags":  [
-                     "cors",
-                     "web-security"
-                 ],
+            "cors",
+            "web-security"
+        ],
         "addedAt":  "2026-12-03T12:33:36.915Z"
     },
     {
@@ -1586,13 +1586,13 @@
         "url":  "https://www.freecodecamp.org/news/learn-rag-and-mcp-fundamentals/",
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
-        "title":  "Learn RAG \u0026 MCP Fundamentals",
+        "title":  "Learn RAG & MCP Fundamentals",
         "snippet":  "Building AI today is about more than just a clever prompt. If you really want to move from playing with standalone tools to creating integrated systems that actually work with your data, our new crash course on the freeCodeCamp.org YouTube channel is...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1769092417621/b2dddb48-37e0-4303-b111-57f643b39bee.jpeg",
         "tags":  [
-                     "rag",
-                     "mcp"
-                 ],
+            "rag",
+            "mcp"
+        ],
         "addedAt":  "2026-12-03T12:33:37.334Z"
     },
     {
@@ -1604,67 +1604,67 @@
         "snippet":  "Artificial intelligence is no longer just a helper, it’s becoming a real coding partner. Over the past year, developers have seen tools like GitHub Copilot and ChatGPT transform how code is written. But these tools mostly live in editors or browsers....",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1760056302216/02783203-e22e-4f23-b5b9-2eae9523124c.png",
         "tags":  [
-                     "opencode",
-                     "ai-coding",
-                     "cli"
-                 ],
+            "opencode",
+            "ai-coding",
+            "cli"
+        ],
         "addedAt":  "2026-12-03T12:33:37.872Z"
     },
     {
         "id":  "post-eda6b52e",
         "url":  "https://www.freecodecamp.org/news/how-to-build-an-adaptive-tic-tac-toe-ai-with-reinforcement-learning-in-javascript/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Build an Adaptive Tic-Tac-Toe AI with Reinforcement Learning in JavaScript",
         "snippet":  "Reinforcement learning (RL) is one of the most powerful paradigms in artificial intelligence. Unlike supervised learning where you train models on labeled datasets, RL agents learn through direct interaction with their environment, receiving rewards ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1759870150966/f65a07a6-123b-45e2-a3f2-bc099638825a.png",
         "tags":  [
-                     "reinforcement-learning",
-                     "javascript"
-                 ],
+            "reinforcement-learning",
+            "javascript"
+        ],
         "addedAt":  "2026-12-03T12:33:38.344Z"
     },
     {
         "id":  "post-f21ba00b",
         "url":  "https://www.freecodecamp.org/news/how-to-use-monorepos-in-flutter/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "How to Use Monorepos in Flutter",
         "snippet":  "As Flutter applications grow beyond a single mobile app, teams quickly encounter a new class of problems. Shared business logic begins to be copied across projects. UI components drift out of sync. Fixes in one app don’t propagate cleanly to others. ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1770234857032/469b96ec-07d5-4ca3-9662-d890790a6a75.png",
         "tags":  [
-                     "flutter",
-                     "monorepo"
-                 ],
+            "flutter",
+            "monorepo"
+        ],
         "addedAt":  "2026-12-03T12:33:38.903Z"
     },
     {
         "id":  "post-e6df0ce9",
         "url":  "https://www.freecodecamp.org/news/build-a-local-rag-app-with-ollama-and-chromadb-in-r/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Build a Local RAG App with Ollama and ChromaDB in R",
         "snippet":  "A Large Language Model (LLM) is a type of machine learning model that is trained to understand and generate human-like text. These models are trained on vast datasets to capture the nuances of human language, enabling them to generate coherent and co...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1744638731389/83993a5e-7a4d-4615-a8c5-582008115fc4.png",
         "tags":  [
-                     "rag",
-                     "ollama",
-                     "local-llm"
-                 ],
+            "rag",
+            "ollama",
+            "local-llm"
+        ],
         "addedAt":  "2026-12-03T12:33:40.009Z"
     },
     {
         "id":  "post-2515d8df",
         "url":  "https://www.freecodecamp.org/news/code-your-own-llama-4-llm-from-scratch/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Code Your Own Llama 4 LLM from Scratch",
-        "snippet":  "Large language models (LLMs) are at the forefront of modern artificial intelligence, enabling applications that can understand and generate human-like language. Meta\u0027s latest release, Llama 4, represents a significant advancement in this field, intro...",
+        "snippet":  "Large language models (LLMs) are at the forefront of modern artificial intelligence, enabling applications that can understand and generate human-like language. Meta's latest release, Llama 4, represents a significant advancement in this field, intro...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1745524611092/1d8941fe-1797-4a24-a294-91505999489e.png",
         "tags":  [
-                     "llm",
-                     "training"
-                 ],
+            "llm",
+            "training"
+        ],
         "addedAt":  "2026-12-03T12:33:40.433Z"
     },
     {
@@ -1676,39 +1676,39 @@
         "snippet":  "My favorite Udemy courses to learn Microservices and Event Driven Architecture on 2026",
         "image":  "Medium",
         "tags":  [
-                     "microservices",
-                     "event-driven",
-                     "courses"
-                 ],
+            "microservices",
+            "event-driven",
+            "courses"
+        ],
         "addedAt":  "2026-12-03T12:33:40.845Z"
     },
     {
         "id":  "post-03fd428b",
         "url":  "https://javarevisited.substack.com/p/7-best-resources-to-crack-faang-level",
         "group":  "Javarevisited",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "7 Best Resources to Crack FAANG-Level Coding and System Design Interviews in 2026",
         "snippet":  "My favorite resources to crack FAANG level system design and coding interviews",
         "image":  "https://substackcdn.com/image/fetch/$s_!8oqK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe03317b-4bec-4d8a-bce5-706337f57baf_700x737.png",
         "tags":  [
-                     "interviews",
-                     "system-design",
-                     "resources"
-                 ],
+            "interviews",
+            "system-design",
+            "resources"
+        ],
         "addedAt":  "2026-12-03T12:39:04.769Z"
     },
     {
         "id":  "post-096f8356",
         "url":  "https://www.kdnuggets.com/the-complete-hugging-face-primer-for-2026",
         "group":  "KDnuggets",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "The Complete Hugging Face Primer for 2026",
         "snippet":  "A practical 2026 guide to Hugging Face. Explore transformers, datasets, sentiment analysis, APIs, fine-tuning, and deployment with Python.",
         "image":  "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-The-Complete-Hugging-Face-Primer-for-2026.png",
         "tags":  [
-                     "hugging-face",
-                     "llm"
-                 ],
+            "hugging-face",
+            "llm"
+        ],
         "addedAt":  "2026-12-03T12:39:05.082Z"
     },
     {
@@ -1720,37 +1720,37 @@
         "snippet":  "When people talk about AI agents, they often imagine something futuristic that can think, talk, and make decisions.  But the truth is, AI agents are already here. And they are working quietly in the background. They answer customer questions, schedul...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1761236715843/f9da63b1-5e7e-4e55-a32a-36159454a3c9.png",
         "tags":  [
-                     "ai-agents",
-                     "fundamentals"
-                 ],
+            "ai-agents",
+            "fundamentals"
+        ],
         "addedAt":  "2026-12-03T12:39:05.445Z"
     },
     {
         "id":  "post-5b527092",
         "url":  "https://www.freecodecamp.org/news/how-to-build-a-production-grade-distributed-chatroom-in-go-full-handbook/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "How to Build a Production-Grade Distributed Chatroom in Go [Full Handbook]",
-        "snippet":  "If you\u0027ve ever wondered how chat applications like Slack, Discord, or WhatsApp work behind the scenes, this tutorial will show you. You\u0027ll build a real-time chat server from scratch using Go, learning the fundamental concepts that power modern commun...",
+        "snippet":  "If you've ever wondered how chat applications like Slack, Discord, or WhatsApp work behind the scenes, this tutorial will show you. You'll build a real-time chat server from scratch using Go, learning the fundamental concepts that power modern commun...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1770999686180/3bccee22-e7e9-477f-8a5f-50800896e972.png",
         "tags":  [
-                     "go",
-                     "distributed-systems"
-                 ],
+            "go",
+            "distributed-systems"
+        ],
         "addedAt":  "2026-12-03T12:39:05.934Z"
     },
     {
         "id":  "post-75ede5ce",
         "url":  "https://www.freecodecamp.org/news/how-to-use-alphaearth-for-similarity-search-in-google-earth-engine/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "How to Use AlphaEarth for Similarity Search in Google Earth Engine",
         "snippet":  "Embeddings have transformed how we search text, images, and code. Instead of matching keywords, you compare vectors, which are numerical representations that capture meaning. Similar items end up clos",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1771351283402/45ebd28e-3837-4efa-bb31-a9060e029e54.png",
         "tags":  [
-                     "embeddings",
-                     "geospatial"
-                 ],
+            "embeddings",
+            "geospatial"
+        ],
         "addedAt":  "2026-12-03T12:39:06.497Z"
     },
     {
@@ -1758,28 +1758,28 @@
         "url":  "https://www.youtube.com/watch?v=d1M3z7lpxJc",
         "group":  "YouTube",
         "category":  "AI Agents",
-        "title":  "Install \u0026 Set Up OpenClaw on a VPS in Minutes — No Mac Mini",
+        "title":  "Install & Set Up OpenClaw on a VPS in Minutes — No Mac Mini",
         "snippet":  "Install and set up OpenClaw (ClawDBot) on an AWS Ubuntu VPS and connect it with OpenAI and Claude API keys. Learn how to integrate a Telegram Bot with OpenCl...",
         "image":  "https://i.ytimg.com/vi/d1M3z7lpxJc/maxresdefault.jpg",
         "tags":  [
-                     "openclaw",
-                     "vps",
-                     "video"
-                 ],
+            "openclaw",
+            "vps",
+            "video"
+        ],
         "addedAt":  "2026-12-03T12:39:07.370Z"
     },
     {
         "id":  "post-b6083aba",
         "url":  "https://www.freecodecamp.org/news/lean-notion-in-12-hours/",
         "group":  "freeCodeCamp",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "Learn Notion in 12 Hours",
         "snippet":  "Stop treating Notion like a digital notebook and start using it as a high-level operating system. We just posted a massive Notion course on the freeCodeCamp.org YouTube channel. This course takes you",
         "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/6ce96877-59d7-415e-99e0-f555367ad490.jpg",
         "tags":  [
-                     "notion",
-                     "productivity"
-                 ],
+            "notion",
+            "productivity"
+        ],
         "addedAt":  "2026-12-03T12:39:07.789Z"
     },
     {
@@ -1791,38 +1791,38 @@
         "snippet":  "In fintech or wealthtech products, people constantly need quick market context. They need to know why a particular stock moved, what changed recently, or what they should watch next. This usually beco",
         "image":  "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/24b80a39-6649-4987-961c-ca4efb964b28.png",
         "tags":  [
-                     "langchain",
-                     "ai-agents",
-                     "streamlit"
-                 ],
+            "langchain",
+            "ai-agents",
+            "streamlit"
+        ],
         "addedAt":  "2026-12-03T12:39:08.257Z"
     },
     {
         "id":  "post-24114cc2",
         "url":  "https://www.freecodecamp.org/news/ai-in-agriculture-book/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "AI in Agriculture: How AI-Enhanced Farming Can Increase Crop Yields [Full Book]",
         "snippet":  "Artificial intelligence is revolutionizing the agriculture industry, paving the way for a future of smarter, more efficient farming practices. Imagine a world where crops are grown with precision and care, maximizing yields like never before. With AI...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1736809244328/d4d5d757-b580-4c18-bc21-dad0bbd75f14.png",
         "tags":  [
-                     "machine-learning",
-                     "agriculture"
-                 ],
+            "machine-learning",
+            "agriculture"
+        ],
         "addedAt":  "2026-12-03T12:39:08.743Z"
     },
     {
         "id":  "post-f928d26b",
         "url":  "https://www.freecodecamp.org/news/build-a-website-screenshot-generator-with-python-and-flask/",
         "group":  "freeCodeCamp",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "Build a Website Screenshot Generator with Python and Flask",
         "snippet":  "Have you ever needed to take screenshots of websites automatically – maybe to track visual changes, include them in reports, or generate previews? Doing this manually can be time-consuming, especially if you need to capture multiple pages regularly. ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1761756575904/17a940c5-352e-47a2-992e-a1973c030c05.png",
         "tags":  [
-                     "python",
-                     "flask"
-                 ],
+            "python",
+            "flask"
+        ],
         "addedAt":  "2026-12-03T12:39:09.064Z"
     },
     {
@@ -1831,27 +1831,27 @@
         "group":  "JetBrains Blog",
         "category":  "AI Agents",
         "title":  "LangChain Python Tutorial: A Complete Guide for 2026",
-        "snippet":  "Learn how to build AI agents with LangChain in 2026 – from chatbots and document Q\u0026A to tools, guardrails, testing, and debugging in PyCharm.",
+        "snippet":  "Learn how to build AI agents with LangChain in 2026 – from chatbots and document Q&A to tools, guardrails, testing, and debugging in PyCharm.",
         "image":  "https://blog.jetbrains.com/wp-content/uploads/2026/02/PC-social-BlogSocialShare-1280x720-1.png",
         "tags":  [
-                     "langchain",
-                     "python",
-                     "ai-agents"
-                 ],
+            "langchain",
+            "python",
+            "ai-agents"
+        ],
         "addedAt":  "2026-12-03T12:39:17.160Z"
     },
     {
         "id":  "post-b7fd3af1",
         "url":  "https://www.freecodecamp.org/news/top-frameworks-for-game-developers/",
         "group":  "freeCodeCamp",
-        "category":  "Web \u0026 Frontend",
+        "category":  "Web & Frontend",
         "title":  "Top Frameworks for Game Developers",
         "snippet":  "Game development has never been more exciting than it is today. With the rise of mobile phones, powerful PCs, and even browser-based platforms, the demand for high-quality games continues to grow at a fast pace.  Developers now have access to a wide ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1761159950014/3c7e5e1c-5e1e-4c9b-b299-53dc20606f12.png",
         "tags":  [
-                     "game-dev",
-                     "frameworks"
-                 ],
+            "game-dev",
+            "frameworks"
+        ],
         "addedAt":  "2026-12-03T12:39:20.398Z"
     },
     {
@@ -1860,12 +1860,12 @@
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
         "title":  "The AI Coding Loop: How to Guide AI With Rules and Tests",
-        "snippet":  "Building great software isn\u0027t about perfect prompts, it\u0027s about a disciplined process. In this guide, I\u0027ll share my workflow for shipping secure code: defining clear goals, mapping edge cases, and bui",
+        "snippet":  "Building great software isn't about perfect prompts, it's about a disciplined process. In this guide, I'll share my workflow for shipping secure code: defining clear goals, mapping edge cases, and bui",
         "image":  "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/b757ebbf-c9e9-44ec-b92c-7a38a8616e68.png",
         "tags":  [
-                     "ai-coding",
-                     "testing"
-                 ],
+            "ai-coding",
+            "testing"
+        ],
         "addedAt":  "2026-12-03T12:39:20.742Z"
     },
     {
@@ -1877,26 +1877,26 @@
         "snippet":  "If you’re like me and have been hooked into running Claude Code on your phone, running several...",
         "image":  "https://media2.dev.to/dynamic/image/width=1000,height=500,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fnzuwtta3j05e1ng7wigz.png",
         "tags":  [
-                     "claude-code",
-                     "tailscale",
-                     "ntfy"
-                 ],
+            "claude-code",
+            "tailscale",
+            "ntfy"
+        ],
         "addedAt":  "2026-12-03T12:39:21.091Z"
     },
     {
         "id":  "post-9ef9899c",
         "url":  "https://www.freecodecamp.org/news/use-arduinos-for-computer-vision/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Use Arduinos for Computer Vision",
         "snippet":  "We just published a new course on the freeCodeCamp.org YouTube channel that mixes computer vision, deep learning, and Arduino into some really fun projects. In this course, you’ll build two hands-on applications using MediaPipe and OpenCV. The first ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1756258472163/30bdd66e-4458-4c70-b596-20685e993d37.png",
         "tags":  [
-                     "computer-vision",
-                     "arduino",
-                     "iot",
-                     "ml"
-                 ],
+            "computer-vision",
+            "arduino",
+            "iot",
+            "ml"
+        ],
         "addedAt":  "2026-12-03T14:54:16.080Z"
     },
     {
@@ -1908,72 +1908,72 @@
         "snippet":  "Master HybridCache in ASP.NET Core .NET 10: BenchmarkDotNet results, stampede protection, tag-based invalidation, Redis L2 setup, and migration from older caches.",
         "image":  "https://codewithmukesh.com/_astro/cover.BhWyHWIj_Z19GOz0.webp",
         "tags":  [
-                     "dotnet",
-                     "aspnet-core",
-                     "caching"
-                 ],
+            "dotnet",
+            "aspnet-core",
+            "caching"
+        ],
         "addedAt":  "2026-12-03T14:56:11.129Z"
     },
     {
         "id":  "post-30745f9b",
         "url":  "https://www.kdnuggets.com/5-github-repositories-to-learn-quantum-machine-learning",
         "group":  "KDnuggets",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "5 GitHub Repositories to Learn Quantum Machine Learning",
         "snippet":  "If you want to learn quantum machine learning in 2025, these five GitHub repositories can get you started in hours, not months.",
         "image":  "https://www.kdnuggets.com/wp-content/uploads/5-GitHub-Repositories-to-Learn-Quantum-Machine-Learning.png",
         "tags":  [
-                     "quantum",
-                     "ml",
-                     "github"
-                 ],
+            "quantum",
+            "ml",
+            "github"
+        ],
         "addedAt":  "2026-12-03T14:56:14.224Z"
     },
     {
         "id":  "post-c0299cae",
         "url":  "https://www.cnx-software.com/2026/04/04/velxio-open-source-self-hosted-arduino-raspberry-pi-and-esp32-simulator/",
         "group":  "CNX Software",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "Velxio: open-source self-hosted Arduino, Raspberry Pi and ESP32 simulator",
         "snippet":  "Velxio is an open-source, self-hosted simulator for Arduino, ESP32, and Raspberry Pi boards that works directly in your web browser. You can drag-and-drop",
         "image":  "https://www.cnx-software.com/wp-content/uploads/2026/04/Velxio-multi-board-simulator.webp",
         "tags":  [
-                     "arduino",
-                     "iot",
-                     "open-source",
-                     "self-hosted"
-                 ],
+            "arduino",
+            "iot",
+            "open-source",
+            "self-hosted"
+        ],
         "addedAt":  "2026-12-03T14:56:14.765Z"
     },
     {
         "id":  "post-d4da1090",
         "url":  "https://www.freecodecamp.org/news/learn-kubernetes-and-eks-for-deployment/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "Learn Kubernetes and EKS for Deployment",
         "snippet":  "Kubernetes has become the de facto standard for container orchestration, allowing developers to efficiently deploy, manage, and scale applications. But deploying Kubernetes clusters in the cloud can be complex. That’s where Amazon Elastic Kubernetes ...",
         "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1740063597212/95295b26-4334-4875-ba73-c71218c47b67.png",
         "tags":  [
-                     "kubernetes",
-                     "aws",
-                     "eks"
-                 ],
+            "kubernetes",
+            "aws",
+            "eks"
+        ],
         "addedAt":  "2026-12-03T14:56:15.451Z"
     },
     {
         "id":  "post-87af5451",
         "url":  "https://www.frankysnotes.com/2026/03/adding-keycloak-authentication-to.html",
-        "group":  "Franky\u0027s Notes",
+        "group":  "Franky's Notes",
         "category":  ".NET",
         "title":  "Adding Keycloak Authentication to an Existing .NET Aspire Application",
-        "snippet":  "By the end of this post, you\u0027ll have a working login/logout flow backed by Keycloak, running locally via Aspire and deployable via Docker Compose.",
+        "snippet":  "By the end of this post, you'll have a working login/logout flow backed by Keycloak, running locally via Aspire and deployable via Docker Compose.",
         "image":  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTUeYUxcf0fczEpY7f-qKXI6G3-tg6eM_-La9DiTLwx0tK0nCMT_HzXAOXgdcAlQ0zOxAMyqM6C4Ppuy3EuAKsh4e1cUctkHX0OlzqfNjz9SbC4I9QvXV8_5TkrGmF0aEEkdAu6507rV612Ufvyq41YHrdoZjscSTBIc_xGtUO_7I9kmN6EkOC-DdvNw0/w1200-h630-p-k-no-nu/keycloak_secret.png",
         "tags":  [
-                     "dotnet",
-                     "aspire",
-                     "keycloak",
-                     "auth"
-                 ],
+            "dotnet",
+            "aspire",
+            "keycloak",
+            "auth"
+        ],
         "addedAt":  "2026-12-03T14:56:23.559Z"
     },
     {
@@ -1981,16 +1981,16 @@
         "url":  "/blog/google-kaggle-5-day-ai-agents-course",
         "group":  "Kode Haven",
         "category":  "AI Agents",
-        "title":  "Google\u0027s 5-Day Intensive AI Agents Course",
+        "title":  "Google's 5-Day Intensive AI Agents Course",
         "snippet":  "Google wrapped its latest 5-day intensive Kaggle course on AI agents with more than ten code samples, five whitepapers, and hands-on projects covering architecture, MCP tools, memory, quality, and production on Vertex AI.",
         "image":  "/images/kaggle-ai-agents-course.webp",
         "tags":  [
-                     "ai-agents",
-                     "mcp",
-                     "kaggle",
-                     "google",
-                     "a2a"
-                 ],
+            "ai-agents",
+            "mcp",
+            "kaggle",
+            "google",
+            "a2a"
+        ],
         "addedAt":  "2026-12-03T15:13:46.015Z"
     },
     {
@@ -2002,27 +2002,27 @@
         "snippet":  "Six GitHub repositories that cover LLM fundamentals, prompt and context engineering, a beginner agent course, deeper GenAI techniques, copy-and-adapt project code, and production ML habits — the first stretch of a ten-repo list.",
         "image":  "/images/github-repos-ai-agents.webp",
         "tags":  [
-                     "ai-agents",
-                     "github",
-                     "llm",
-                     "learning",
-                     "prompt-engineering"
-                 ],
+            "ai-agents",
+            "github",
+            "llm",
+            "learning",
+            "prompt-engineering"
+        ],
         "addedAt":  "2026-12-03T15:29:15.463Z"
     },
     {
         "id":  "post-cd1ed22d",
         "url":  "https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/how-to-remember-everything-you/1031.pdf",
         "group":  "Readwise",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "How to Remember Everything You Read",
         "snippet":  "A cheat sheet of reading heuristics for comprehension and retention: preview the structure first, read with questions in mind, and read in layered passes, each with why it works and how to apply it.",
         "image":  "",
         "tags":  [
-                     "learning",
-                     "reading",
-                     "productivity"
-                 ],
+            "learning",
+            "reading",
+            "productivity"
+        ],
         "addedAt":  "2026-12-03T15:30:50.483Z"
     },
     {
@@ -2034,12 +2034,12 @@
         "snippet":  "Module 1 of the official Microsoft Defender for Cloud labs sets up a trial subscription, deploys a representative Azure estate including AKS, and turns on Defender for Cloud so the later modules have something to inspect.",
         "image":  "/images/defender-for-cloud-lab-architecture.webp",
         "tags":  [
-                     "azure",
-                     "defender-for-cloud",
-                     "security",
-                     "cloud",
-                     "labs"
-                 ],
+            "azure",
+            "defender-for-cloud",
+            "security",
+            "cloud",
+            "labs"
+        ],
         "addedAt":  "2026-12-03T16:01:22.977Z"
     },
     {
@@ -2051,27 +2051,27 @@
         "snippet":  "Learn the options pattern to represent groups of related settings in .NET apps. The options pattern uses classes to provide strongly-typed access to settings.",
         "image":  "https://learn.microsoft.com/dotnet/media/dotnet-logo.png",
         "tags":  [
-                     "dotnet",
-                     "configuration",
-                     "options-pattern",
-                     "dependency-injection"
-                 ],
+            "dotnet",
+            "configuration",
+            "options-pattern",
+            "dependency-injection"
+        ],
         "addedAt":  "2026-12-03T16:03:35.149Z"
     },
     {
         "id":  "post-471ed098",
         "url":  "https://ambesasql.com/",
         "group":  "AmbesaSQL",
-        "category":  "Backend \u0026 Databases",
+        "category":  "Backend & Databases",
         "title":  "AmbesaSQL: one SQL engine in your app, on a server and in the browser",
         "snippet":  "One SQL engine inside your application, on a server and in the browser. Coming soon: sign up for early access.",
         "image":  "https://ambesasql.com/assets/og-image.png",
         "tags":  [
-                     "sql",
-                     "database",
-                     "embedded",
-                     "wasm"
-                 ],
+            "sql",
+            "database",
+            "embedded",
+            "wasm"
+        ],
         "addedAt":  "2026-12-03T16:15:33.602Z"
     },
     {
@@ -2083,10 +2083,10 @@
         "snippet":  "Five algorithms, one question: how many requests did this caller really send, and when?",
         "image":  "https://substackcdn.com/image/fetch/$s_!KC6b!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64573857-c77c-4c41-8ece-144dc5530015_1800x1001.jpeg",
         "tags":  [
-                     "rate-limiting",
-                     "system-design",
-                     "algorithms"
-                 ],
+            "rate-limiting",
+            "system-design",
+            "algorithms"
+        ],
         "addedAt":  "2026-12-03T16:15:41.734Z"
     },
     {
@@ -2094,31 +2094,31 @@
         "url":  "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
         "group":  "freeCodeCamp",
         "category":  "AI Agents",
-        "title":  "AI Agents for Beginners – From Architecture to a Working Sales \u0026 Lead Enrichment Agent",
+        "title":  "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
         "snippet":  "An AI agent is an LLM given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. This course builds one that researches each new sales lead.",
         "image":  "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg",
         "tags":  [
-                     "ai-agents",
-                     "llm",
-                     "python",
-                     "beginners"
-                 ],
+            "ai-agents",
+            "llm",
+            "python",
+            "beginners"
+        ],
         "addedAt":  "2026-12-04T11:10:14.562Z"
     },
     {
         "id":  "post-310cadfb",
         "url":  "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
         "group":  "freeCodeCamp",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "The Math Behind Using LoRA to Fine-Tune LLMs",
-        "snippet":  "If you\u0027ve been following LLMs, you\u0027ve likely come across fine-tuning. But what actually happens under the hood? This article walks through the math behind LoRA.",
+        "snippet":  "If you've been following LLMs, you've likely come across fine-tuning. But what actually happens under the hood? This article walks through the math behind LoRA.",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png",
         "tags":  [
-                     "lora",
-                     "fine-tuning",
-                     "llm",
-                     "math"
-                 ],
+            "lora",
+            "fine-tuning",
+            "llm",
+            "math"
+        ],
         "addedAt":  "2026-12-04T11:10:25.381Z"
     },
     {
@@ -2127,15 +2127,15 @@
         "group":  "Kode Haven",
         "category":  "AI Agents",
         "title":  "Seven GitHub Repos for Turning Claude into a Team of Agents",
-        "snippet":  "Seven repositories for multi-agent Claude workflows — Claude Code, official cookbooks, skills, CrewAI, LangGraph and MCP servers — checked against GitHub and Anthropic\u0027s orchestrator-worker research write-up.",
+        "snippet":  "Seven repositories for multi-agent Claude workflows — Claude Code, official cookbooks, skills, CrewAI, LangGraph and MCP servers — checked against GitHub and Anthropic's orchestrator-worker research write-up.",
         "image":  "/images/claude-multi-agent-hero.webp",
         "tags":  [
-                     "ai-agents",
-                     "claude",
-                     "anthropic",
-                     "mcp",
-                     "multi-agent"
-                 ],
+            "ai-agents",
+            "claude",
+            "anthropic",
+            "mcp",
+            "multi-agent"
+        ],
         "addedAt":  "2026-12-04T13:16:22.576Z"
     },
     {
@@ -2143,16 +2143,16 @@
         "url":  "/blog/ten-google-repos-for-gemini-agents",
         "group":  "Kode Haven",
         "category":  "AI Agents",
-        "title":  "Ten Google Repos for Gemini Agents — What\u0027s Real and What Isn\u0027t",
+        "title":  "Ten Google Repos for Gemini Agents — What's Real and What Isn't",
         "snippet":  "Ten widely shared Google and Gemini agent repositories, checked against GitHub and official Gemini 4 docs — with the department-replacing hype stripped out, and current repo names and model IDs.",
         "image":  "/images/google-gemini-repo-loop.webp",
         "tags":  [
-                     "ai-agents",
-                     "gemini",
-                     "google",
-                     "adk",
-                     "a2a"
-                 ],
+            "ai-agents",
+            "gemini",
+            "google",
+            "adk",
+            "a2a"
+        ],
         "addedAt":  "2026-12-04T13:20:55.381Z"
     },
     {
@@ -2164,57 +2164,57 @@
         "snippet":  "Developers spend a lot of time securing their code, but attackers often go after the people instead. How social engineering attacks target developers and how to defend against them.",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png",
         "tags":  [
-                     "security",
-                     "social-engineering",
-                     "phishing"
-                 ],
+            "security",
+            "social-engineering",
+            "phishing"
+        ],
         "addedAt":  "2026-12-04T13:23:30.995Z"
     },
     {
         "id":  "post-3af3db07",
         "url":  "https://csailmit.substack.com/p/rethinking-the-source-of-truth-for",
         "group":  "MIT CSAIL",
-        "category":  "LLMs \u0026 ML",
+        "category":  "LLMs & ML",
         "title":  "Rethinking the Source of Truth for Programming in the Intelligence Age",
         "snippet":  "MIT professor Saman Amarasinghe says that AI-written software needs a new, durable source of truth beyond human-oriented code.",
         "image":  "https://substackcdn.com/image/fetch/$s_!7k19!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7390af7-c309-4262-a56d-b4fb6910d4c0_1536x1024.png",
         "tags":  [
-                     "ai-coding",
-                     "software-engineering",
-                     "mit"
-                 ],
+            "ai-coding",
+            "software-engineering",
+            "mit"
+        ],
         "addedAt":  "2026-12-04T13:23:31.367Z"
     },
     {
         "id":  "post-cd954bfc",
         "url":  "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "How to Deploy Genkit Apps on Cloudflare Workers",
-        "snippet":  "Genkit is Google\u0027s open-source framework for AI apps, with structured output, tool calling, RAG and streaming. This guide shows how to deploy a Genkit app on Cloudflare Workers.",
+        "snippet":  "Genkit is Google's open-source framework for AI apps, with structured output, tool calling, RAG and streaming. This guide shows how to deploy a Genkit app on Cloudflare Workers.",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png",
         "tags":  [
-                     "genkit",
-                     "cloudflare",
-                     "gemini",
-                     "serverless"
-                 ],
+            "genkit",
+            "cloudflare",
+            "gemini",
+            "serverless"
+        ],
         "addedAt":  "2026-12-04T13:23:31.735Z"
     },
     {
         "id":  "post-f3889b35",
         "url":  "https://codinggopher.com/",
         "group":  "The Coding Gopher",
-        "category":  "Career \u0026 Learning",
+        "category":  "Career & Learning",
         "title":  "The Coding Gopher: Software Engineering Courses, Visually Explained",
         "snippet":  "Animated video courses on System Design, AI Engineering, Backend and Cloud, aimed at going from junior to senior by thinking in systems, not snippets.",
         "image":  "https://codinggopher.com/og/site.png",
         "tags":  [
-                     "courses",
-                     "system-design",
-                     "backend",
-                     "ai-engineering"
-                 ],
+            "courses",
+            "system-design",
+            "backend",
+            "ai-engineering"
+        ],
         "addedAt":  "2026-12-07T13:55:20.607Z"
     },
     {
@@ -2226,27 +2226,27 @@
         "snippet":  "A course on threat modelling with STRIDE and the OWASP Top 10, the web vulnerabilities developers most often ship to production, and how to avoid them.",
         "image":  "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg",
         "tags":  [
-                     "security",
-                     "owasp",
-                     "stride",
-                     "backend"
-                 ],
+            "security",
+            "owasp",
+            "stride",
+            "backend"
+        ],
         "addedAt":  "2026-12-07T13:55:28.765Z"
     },
     {
         "id":  "post-bb20916e",
         "url":  "https://www.freecodecamp.org/news/how-opentelemetry-works/",
         "group":  "freeCodeCamp",
-        "category":  "DevOps \u0026 Cloud",
+        "category":  "DevOps & Cloud",
         "title":  "How OpenTelemetry Works: A Complete Guide",
         "snippet":  "A complete guide to OpenTelemetry for developers and DevOps engineers: how traces, metrics and logs are collected for observability and debugging distributed systems.",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32307170-27b3-463c-bae9-da3dbfd2a634.png",
         "tags":  [
-                     "opentelemetry",
-                     "observability",
-                     "monitoring",
-                     "distributed-systems"
-                 ],
+            "opentelemetry",
+            "observability",
+            "monitoring",
+            "distributed-systems"
+        ],
         "addedAt":  "2026-12-07T13:55:32.114Z"
     },
     {
@@ -2258,11 +2258,109 @@
         "snippet":  "How to use OpenTelemetry to get visibility into what agentic coding tools like Claude Code are doing as more development work moves to agents.",
         "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/2a729ee5-e1b9-4198-91cd-251b9c12867f.png",
         "tags":  [
-                     "claude-code",
-                     "opentelemetry",
-                     "observability",
-                     "ai-agents"
-                 ],
+            "claude-code",
+            "opentelemetry",
+            "observability",
+            "ai-agents"
+        ],
         "addedAt":  "2026-12-07T13:55:40.296Z"
+    },
+    {
+        "id":  "post-f52a8cc3",
+        "url":  "https://www.youtube.com/watch?v=W4sODwnOcCo",
+        "group":  "YouTube",
+        "category":  ".NET",
+        "title":  "DDD and EF Core: Map Domain Entities the Right Way",
+        "snippet":  "A practical .NET 10 tutorial on mapping Domain-Driven Design entities, aggregate roots, value objects and private collections with the EF Core 10 Fluent API, using an Order Management example.",
+        "image":  "https://i.ytimg.com/vi/W4sODwnOcCo/maxresdefault.jpg",
+        "tags":  [
+            "dotnet",
+            "ef-core",
+            "ddd",
+            "video"
+        ],
+        "addedAt":  "2026-12-10T06:57:35.441Z"
+    },
+    {
+        "id":  "post-7797e356",
+        "url":  "https://www.freecodecamp.org/news/how-to-build-a-multi-tenant-saas-platform-with-next-js-express-and-prisma/",
+        "group":  "freeCodeCamp",
+        "category":  "System Design",
+        "title":  "How to Build a Multi-Tenant SaaS Platform with Next.js, Express, and Prisma",
+        "snippet":  "Build a multi-tenant portfolio SaaS from scratch: an Express and Prisma backend that stores each user as a tenant, Next.js middleware that routes subdomains, and a JSON-driven template system.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/ef0c87aa-4455-4230-9669-bf2c13db9947.png",
+        "tags":  [
+            "multi-tenancy",
+            "saas",
+            "nextjs",
+            "express",
+            "prisma"
+        ],
+        "addedAt":  "2026-12-10T06:57:38.836Z"
+    },
+    {
+        "id":  "post-f8267e04",
+        "url":  "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
+        "snippet":  "A course on building, testing and packaging a cross-platform iOS and Android travel planner app with Claude Code, React Native and Expo, using Expo's cloud simulators and its parallel QA Swarm agents.",
+        "image":  "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg",
+        "tags":  [
+            "claude-code",
+            "expo",
+            "react-native",
+            "mobile",
+            "ai-agents"
+        ],
+        "addedAt":  "2026-12-10T06:57:39.410Z"
+    },
+    {
+        "id":  "post-8856a1d7",
+        "url":  "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "How to Manage Context for Long-Running AI Agents",
+        "snippet":  "Three context engineering techniques for long-running agents, built into a bug triage agent with Google's Agent Development Kit: keeping requirements in session state, storing full reports as artifacts, and compaction.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png",
+        "tags":  [
+            "ai-agents",
+            "context-engineering",
+            "google-adk",
+            "llm"
+        ],
+        "addedAt":  "2026-12-10T06:57:39.780Z"
+    },
+    {
+        "id":  "post-1388404f",
+        "url":  "https://javarevisited.substack.com/p/how-ai-agents-actually-work-the-loop",
+        "group":  "Javarevisited",
+        "category":  "AI Agents",
+        "title":  "The Secret Behind AI Agents: The Loop That Makes Them Work",
+        "snippet":  "An agent is a while-loop around a language model. Almost every failure comes from the loop, the tools, or the missing guardrails.",
+        "image":  "https://substackcdn.com/image/fetch/$s_!g7JR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59ffd0f4-7067-4722-9593-ae4706aab962_1200x600.jpeg",
+        "tags":  [
+            "ai-agents",
+            "llm",
+            "tool-calling",
+            "guardrails"
+        ],
+        "addedAt":  "2026-12-10T06:57:40.168Z"
+    },
+    {
+        "id":  "post-2029e58d",
+        "url":  "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+        "group":  "freeCodeCamp",
+        "category":  "DevOps & Cloud",
+        "title":  "How to Build a Container Runtime in Go",
+        "snippet":  "Build your own container runtime in about 250 lines of Go, using Linux namespaces, pivot_root, overlay filesystems and cgroups, to understand how Docker works under the hood.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png",
+        "tags":  [
+            "go",
+            "containers",
+            "docker",
+            "linux"
+        ],
+        "addedAt":  "2026-12-10T06:57:40.539Z"
     }
 ]
