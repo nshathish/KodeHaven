@@ -2362,5 +2362,245 @@
             "linux"
         ],
         "addedAt":  "2026-12-10T06:57:40.539Z"
+    },
+    {
+        "id":  "post-d620ffa1",
+        "url":  "https://www.freecodecamp.org/news/openai-codex-crash-course/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "OpenAI Codex Crash Course",
+        "snippet":  "A hands-on beginner course on OpenAI Codex: installation, pricing and the interface, scheduled background automations, external context from Notion and Supabase, GitHub pull requests, and switching between Plan Mode and Go Mode.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/d979dc56-fa0e-44b8-be4a-52695ce45d78.jpg",
+        "tags":  [
+            "openai-codex",
+            "ai-coding",
+            "ai-agents"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-63c293c2",
+        "url":  "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+        "snippet":  "Build and deploy a full-stack agentic home network security app in about 10 minutes with Serverpod App Studio and Antigravity, using a Dart backend, PostgreSQL and two Gemini AI agents.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png",
+        "tags":  [
+            "a2a",
+            "a2ui",
+            "flutter",
+            "security",
+            "ai-agents"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-dd4b0674",
+        "url":  "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-a-new-way-to-see-and-manage-your-tabs-and-agents/",
+        "group":  "Microsoft DevBlogs",
+        "category":  "AI Agents",
+        "title":  "Intelligent Terminal 0.3: A new way to manage your tabs and agents",
+        "snippet":  "Intelligent Terminal 0.3 adds a sidebar for managing tabs and agent sessions, with live agent status, pinning, global search, an agents filter, detection of installed agent CLIs, and headless mode.",
+        "image":  "https://devblogs.microsoft.com/commandline/wp-content/uploads/sites/33/2026/11/hero.webp",
+        "tags":  [
+            "windows-terminal",
+            "cli",
+            "ai-agents"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-605a0fab",
+        "url":  "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "group":  "Microsoft Research",
+        "category":  "LLMs & ML",
+        "title":  "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+        "snippet":  "Microsoft Research shares its work at NeurIPS 2026, spanning frontier AI capabilities, foundational research, efficiency and real-world impact, including seven Microsoft papers selected for oral presentation.",
+        "image":  "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-Story-FB_X_BSKY_LI_1200x627.jpg",
+        "tags":  [
+            "research",
+            "neurips",
+            "ai",
+            "machine-learning"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-7172f10e",
+        "url":  "https://www.freecodecamp.org/news/how-ai-is-changing-malware-detection/",
+        "group":  "freeCodeCamp",
+        "category":  "Security",
+        "title":  "How AI Is Changing Malware Detection: From Traditional Antivirus to Next-Gen Protection",
+        "snippet":  "How malware detection moved from signature scanning to machine learning, behaviour tracking that catches ransomware as it runs, and cloud threat data, as AV-TEST records over 450,000 new malicious programs a day.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/891dc84b-49d3-4823-bf82-fc5acac84c43.png",
+        "tags":  [
+            "malware",
+            "security",
+            "machine-learning",
+            "antivirus"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-c84f5b3d",
+        "url":  "https://www.freecodecamp.org/news/real-time-systems-for-web-developers-from-theory-to-a-live-go-react-app/",
+        "group":  "freeCodeCamp",
+        "category":  "System Design",
+        "title":  "Real-Time Systems for Web Developers: From Theory to a Live Go + React App",
+        "snippet":  "What real-time systems are and why most web apps are not real-time, then build a soft real-time app with Go, React and TypeScript that enforces deadlines and visualises latency and missed deadlines.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1767748231282/074fcd8b-8808-4a3d-8c9c-17d5a7b388e6.png",
+        "tags":  [
+            "real-time",
+            "go",
+            "react",
+            "system-design"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-259e715e",
+        "url":  "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+        "group":  "freeCodeCamp",
+        "category":  "Web & Frontend",
+        "title":  "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+        "snippet":  "Scroll-driven animations can now be done with CSS alone, but they often fail silently. This guide shows how to debug them with Chrome DevTools and its AI assistance.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png",
+        "tags":  [
+            "css",
+            "animation",
+            "chrome-devtools",
+            "ai-coding"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-06c595b5",
+        "url":  "https://huggingface.co/learn/agents-course/unit0/introduction",
+        "group":  "Hugging Face",
+        "category":  "AI Agents",
+        "title":  "Welcome to the 🤗 AI Agents Course · Hugging Face",
+        "snippet":  "The introduction to Hugging Face's free AI Agents Course, which takes you from beginner to expert in understanding, using and building AI agents, with a syllabus, self-audit or certification paths.",
+        "image":  "https://cdn-thumbnails.huggingface.co/social-thumbnails/learn/agents-course/unit0/introduction.png",
+        "tags":  [
+            "ai-agents",
+            "courses",
+            "huggingface",
+            "llm"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-a093002d",
+        "url":  "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+        "group":  "freeCodeCamp",
+        "category":  "Backend & Databases",
+        "title":  "How to Build a Job Search Engine with PostgreSQL and pgvector",
+        "snippet":  "A build-along tutorial on a job search engine that supports both keyword and vector (semantic) search with PostgreSQL and pgvector, including an HNSW index and a distance threshold.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8feae372-3192-4bf9-89f6-b80d8d5c7b4b.png",
+        "tags":  [
+            "postgresql",
+            "pgvector",
+            "vector-search",
+            "semantic-search"
+        ],
+        "addedAt":  "2026-12-12T06:05:18.217Z"
+    },
+    {
+        "id":  "post-854a85c8",
+        "url":  "https://www.youtube.com/watch?v=_kJjZvfrP8Q",
+        "group":  "YouTube",
+        "category":  "Backend & Databases",
+        "title":  "Java Spring Boot + Flyway: Automate Database Migrations Like a PRO! (Full Tutorial)",
+        "snippet":  "Build a Spring Boot application from scratch and integrate Flyway to manage database schema changes with version-controlled SQL migration scripts, using PostgreSQL in Docker.",
+        "image":  "https://i.ytimg.com/vi/_kJjZvfrP8Q/hqdefault.jpg",
+        "tags":  [
+            "java",
+            "spring-boot",
+            "flyway",
+            "postgresql",
+            "video"
+        ],
+        "addedAt":  "2026-12-13T10:55:24.664Z"
+    },
+    {
+        "id":  "post-85ac814e",
+        "url":  "https://www.freecodecamp.org/news/prepare-for-the-databricks-data-engineer-associate-certification-exam-and-pass/",
+        "group":  "freeCodeCamp",
+        "category":  "Career & Learning",
+        "title":  "Prepare for the Databricks Data Engineer Associate Certification Exam – And Pass!",
+        "snippet":  "A free course from Andrew Brown on preparing for the Databricks Data Engineer Associate certification, from data basics to ETL with Spark SQL and PySpark, Delta Lake, and deploying and orchestrating workloads with Databricks workflows.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1758240485028/92a6e945-7b24-44d5-a9ff-3702f2db7a2d.png",
+        "tags":  [
+            "databricks",
+            "certifications",
+            "data-engineering",
+            "spark"
+        ],
+        "addedAt":  "2026-12-13T10:55:24.664Z"
+    },
+    {
+        "id":  "post-6c316c91",
+        "url":  "https://www.freecodecamp.org/news/catch-security-vulnerabilities-code-pull-requests/",
+        "group":  "freeCodeCamp",
+        "category":  "Security",
+        "title":  "How to Catch Security Vulnerabilities in Code Before They Reach Your Pull Requests",
+        "snippet":  "Shift security left by running static application security testing locally through Git pre-commit hooks: install the DevSkim CLI, add a secret scanner, verify the setup with a deliberate failure, and enforce the same checks in CI.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/1443bfb4-581b-457b-afc3-7a85dd5fb3be.png",
+        "tags":  [
+            "security",
+            "sast",
+            "pre-commit",
+            "devskim",
+            "secret-scanning"
+        ],
+        "addedAt":  "2026-12-13T10:55:24.664Z"
+    },
+    {
+        "id":  "post-c58500bc",
+        "url":  "https://medium.com/javarevisited/7-best-system-design-resources-for-faang-maang-interviews-in-2027-ed344e12fc7a",
+        "group":  "Javarevisited",
+        "category":  "Career & Learning",
+        "title":  "7 Best System Design Resources for FAANG/MAANG Interviews in 2027",
+        "snippet":  "Preparing for Meta, Google, Apple, Amazon, and Netflix interviews? The best courses, platforms, and mock interview tools to nail system design.",
+        "image":  "https://javarevisited.wordpress.com/wp-content/uploads/2026/12/50130dd01b5868c2b4e5af8f4598cfa1a869a32d68bbab01b20743a88d51a125.png",
+        "tags":  [
+            "system-design",
+            "interviews",
+            "resources"
+        ],
+        "addedAt":  "2026-12-13T10:55:24.664Z"
+    },
+    {
+        "id":  "post-90622127",
+        "url":  "https://www.freecodecamp.org/news/mastering-the-javascript-event-loop/",
+        "group":  "freeCodeCamp",
+        "category":  "Web & Frontend",
+        "title":  "Mastering the JavaScript Event Loop",
+        "snippet":  "A one-hour course that goes under the hood of the JavaScript runtime with animations and diagrams, covering the call stack, Web APIs, the task queue vs. microtask queue, and the event loop.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/0f6a748e-4b2e-4fd8-9592-d6ab4eb83dd3.jpg",
+        "tags":  [
+            "javascript",
+            "event-loop",
+            "async",
+            "web-apis"
+        ],
+        "addedAt":  "2026-12-13T10:55:24.664Z"
+    },
+    {
+        "id":  "post-c3405e92",
+        "url":  "https://www.freecodecamp.org/news/how-to-write-a-linux-kernel-module-that-actually-builds/",
+        "group":  "freeCodeCamp",
+        "category":  "DevOps & Cloud",
+        "title":  "How to Write a Linux Kernel Module That Actually Builds",
+        "snippet":  "Walks through a complete 22-line loadable Linux kernel module and the machinery around it: object files, metadata, exported and unresolved symbols, and the final .ko file.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/f8a7aabd-8494-42d5-86a1-e1eb51c2d0a7.png",
+        "tags":  [
+            "linux",
+            "kernel",
+            "c",
+            "systems-programming"
+        ],
+        "addedAt":  "2026-12-13T10:55:24.664Z"
     }
 ]
