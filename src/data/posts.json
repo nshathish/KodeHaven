@@ -2602,5 +2602,103 @@
             "systems-programming"
         ],
         "addedAt":  "2026-12-13T10:55:24.664Z"
+    },
+    {
+        "id":  "post-16b973e6",
+        "url":  "https://www.freecodecamp.org/news/how-to-run-open-source-llms-locally-and-in-the-cloud/",
+        "group":  "freeCodeCamp",
+        "category":  "LLMs & ML",
+        "title":  "How to Run Open Source LLMs Locally and in the Cloud",
+        "snippet":  "A course from Andrew Brown on running open LLMs such as Gemma, Kimi and GLM locally and in the cloud, using coding harnesses like Claude Code and Pi Agent, and benchmarking model performance and hardware requirements.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/5e964c21-8ba1-4c64-8dee-be757e52cac6.jpg",
+        "tags":  [
+            "local-llm",
+            "llm",
+            "open-source",
+            "ai-coding"
+        ],
+        "addedAt":  "2026-12-17T07:37:27.262Z"
+    },
+    {
+        "id":  "post-91d6ca19",
+        "url":  "https://www.freecodecamp.org/news/saas-payment-flow-stripe-webhooks-email/",
+        "group":  "freeCodeCamp",
+        "category":  "Backend & Databases",
+        "title":  "How to Build a Complete SaaS Payment Flow with Stripe, Webhooks, and Email Notifications",
+        "snippet":  "Build the whole SaaS payment lifecycle with Stripe, not just checkout: database schema, webhooks, granting access, refunds, abandoned-cart recovery and transactional emails, with examples from a production app.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/de7d5c4d-062c-4879-892c-4486c7c461af.png",
+        "tags":  [
+            "stripe",
+            "payments",
+            "webhooks",
+            "saas",
+            "typescript"
+        ],
+        "addedAt":  "2026-12-17T07:37:27.262Z"
+    },
+    {
+        "id":  "post-e9de31c6",
+        "url":  "https://medium.com/javarevisited/the-forward-deployed-engineer-role-is-exploding-in-the-ai-era-how-to-prepare-for-fde-interviews-in-31d27a78be64",
+        "group":  "Javarevisited",
+        "category":  "Career & Learning",
+        "title":  "The Forward Deployed Engineer Role Is Exploding in the AI Era: How to Prepare for FDE Interviews in 2027",
+        "snippet":  "What a Forward Deployed Engineer does, why AI companies like OpenAI, Anthropic, Google and Palantir are hiring them, which skills you need, and how to prepare for FDE interviews.",
+        "image":  "https://javarevisited.wordpress.com/wp-content/uploads/2026/12/f23f9397321c9238b506af172bb5b58117ea1a06c33fc09b3f7302e687a728d8.png",
+        "tags":  [
+            "career",
+            "interviews",
+            "ai-engineering",
+            "fde"
+        ],
+        "addedAt":  "2026-12-17T07:37:27.262Z"
+    },
+    {
+        "id":  "post-09589365",
+        "url":  "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+        "group":  ".NET Blog",
+        "category":  "LLMs & ML",
+        "title":  "Serve open models with vLLM, .NET, and Aspire",
+        "snippet":  "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, chat with your own documents, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs.",
+        "image":  "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/vllm-dotnet-aspire-thumbnail.webp",
+        "tags":  [
+            "vllm",
+            "dotnet",
+            "aspire",
+            "llm",
+            "azure"
+        ],
+        "addedAt":  "2026-12-17T07:37:27.262Z"
+    },
+    {
+        "id":  "post-e1bab14d",
+        "url":  "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/",
+        "group":  "Microsoft DevBlogs",
+        "category":  ".NET",
+        "title":  "Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs",
+        "snippet":  "Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost, so you can sign users in and call Microsoft Graph, locally and in Azure, without client secrets or hard-coded redirect URIs.",
+        "image":  "https://devblogs.microsoft.com/aspire/wp-content/uploads/sites/90/2026/12/featured-image.webp",
+        "tags":  [
+            "aspire",
+            "entra-id",
+            "auth",
+            "dotnet"
+        ],
+        "addedAt":  "2026-12-17T07:37:27.262Z"
+    },
+    {
+        "id":  "post-37abc5f6",
+        "url":  "https://huggingface.co/blog/huggingface/llama-windows",
+        "group":  "Hugging Face",
+        "category":  "LLMs & ML",
+        "title":  "Introducing Llama Windows: llama.cpp in your Windows tray",
+        "snippet":  "Llama Windows is a free, open-source app that puts llama.cpp in the Windows 11 tray: pick a model from the Hugging Face Hub, download it in one click and run it locally, with no terminal, build step or admin rights.",
+        "image":  "https://cdn-uploads.huggingface.co/production/uploads/5e67c47c100906368940747e/SxLBeoj5u_0KEIBoKgwo7.png",
+        "tags":  [
+            "llama-cpp",
+            "local-llm",
+            "windows",
+            "huggingface"
+        ],
+        "addedAt":  "2026-12-17T07:37:27.262Z"
     }
 ]
