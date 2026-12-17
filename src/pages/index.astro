@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
 import posts from '../data/posts.json';
+import { originOf } from '../lib/origin.mjs';
 
 const allPosts = [...posts].sort((a, b) => {
   const ta = Date.parse(a.addedAt) || 0;
@@ -10,10 +11,13 @@ const allPosts = [...posts].sort((a, b) => {
 });
 
 const categoryCounts = new Map();
+const originCounts = new Map();
 const tagCounts = new Map();
 
 for (const post of allPosts) {
   const category = post.category || 'Uncategorised';
+  const origin = originOf(post);
+  originCounts.set(origin, (originCounts.get(origin) || 0) + 1);
   categoryCounts.set(category, (categoryCounts.get(category) || 0) + 1);
   for (const tag of post.tags || []) {
     const name = String(tag).trim();
@@ -24,6 +28,11 @@ for (const post of allPosts) {
 
 const categories = [...categoryCounts.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+// Only origins with more than 5 posts get a pill.
+const ORIGIN_MIN_POSTS = 5;
+const origins = [...originCounts.entries()]
+  .filter(([, count]) => count > ORIGIN_MIN_POSTS)
+  .sort((a, b) => a[0].localeCompare(b[0]));
 ---
 
 <Layout title="Kode Haven">
@@ -61,6 +70,21 @@ const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeC
       ))}
     </div>
 
+    {origins.length > 0 && (
+      <div class="origin-row">
+        <span class="origin-row__label" id="origin-label">Origin</span>
+        <div class="tabs tabs--origin" role="group" aria-labelledby="origin-label">
+          <button class="tab tab--origin is-active" type="button" data-origin="all" aria-pressed="true">
+            All <span class="count">{allPosts.length}</span>
+          </button>
+          {origins.map(([name, count]) => (
+            <button class="tab tab--origin" type="button" data-origin={name} aria-pressed="false">
+              {name} <span class="count">{count}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    )}
   </div>
 
   <div class="layout">
@@ -93,13 +117,14 @@ const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeC
         image={post.image}
         tags={post.tags}
         addedAt={post.addedAt}
+        origin={originOf(post)}
       />
     ))}
   </section>
 
   <div class="empty" id="empty">
     <h2>No posts match</h2>
-    <p>Try another search, category, or tag.</p>
+    <p>Try another search, category, origin, or tag.</p>
   </div>
   </div>
   </div>

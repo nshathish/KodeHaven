@@ -9,9 +9,10 @@ interface Props {
   image?: string | null;
   tags?: string[];
   addedAt: string;
+  origin?: string;
 }
 
-const { id, url, group, category, title, snippet, image, tags = [], addedAt } = Astro.props;
+const { id, url, group, category, title, snippet, image, tags = [], addedAt, origin = group } = Astro.props;
 
 const hasImage = Boolean(image && String(image).trim());
 const letter = (group || category || 'P').trim().charAt(0).toUpperCase();
@@ -33,6 +34,7 @@ const addedLabel = Number.isNaN(addedDate.getTime())
   class="card"
   data-id={id}
   data-category={category}
+  data-origin={origin}
   data-tags={tags.join(',')}
   data-search={searchText}
 >

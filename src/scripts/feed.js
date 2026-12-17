@@ -2,6 +2,7 @@ export function initFeed() {
   const search = document.querySelector('#search');
   const tabs = [...document.querySelectorAll('.tab[data-category]')];
   const chips = [...document.querySelectorAll('.chip[data-tag]')];
+  const originTabs = [...document.querySelectorAll('.tab[data-origin]')];
   const cards = [...document.querySelectorAll('.card')];
   const empty = document.querySelector('#empty');
 
@@ -9,6 +10,7 @@ export function initFeed() {
 
   const state = {
     category: 'all',
+    origin: 'all',
     tags: new Set(),
     query: '',
   };
@@ -19,6 +21,7 @@ export function initFeed() {
 
     for (const card of cards) {
       const category = card.dataset.category || '';
+      const origin = card.dataset.origin || '';
       const tags = (card.dataset.tags || '')
         .split(',')
         .map((tag) => tag.trim())
@@ -26,10 +29,11 @@ export function initFeed() {
       const haystack = card.dataset.search || '';
 
       const categoryOk = state.category === 'all' || category === state.category;
+      const originOk = state.origin === 'all' || origin === state.origin;
       const tagsOk =
         state.tags.size === 0 || [...state.tags].every((tag) => tags.includes(tag));
       const searchOk = !query || haystack.includes(query);
-      const show = categoryOk && tagsOk && searchOk;
+      const show = categoryOk && originOk && tagsOk && searchOk;
 
       card.classList.toggle('is-hidden', !show);
       if (show) visible += 1;
@@ -50,6 +54,16 @@ export function initFeed() {
     tab.addEventListener('click', () => {
       state.category = tab.dataset.category || 'all';
       setActive(tabs, 'data-category', state.category);
+      apply();
+    });
+  });
+
+  originTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const origin = tab.dataset.origin || 'all';
+      // Clicking the active origin pill again clears the origin filter.
+      state.origin = origin !== 'all' && state.origin === origin ? 'all' : origin;
+      setActive(originTabs, 'data-origin', state.origin);
       apply();
     });
   });
