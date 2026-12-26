@@ -2700,5 +2700,118 @@
             "huggingface"
         ],
         "addedAt":  "2026-12-17T07:37:27.262Z"
+    },
+    {
+        "id":  "post-48e39ba8",
+        "url":  "https://www.freecodecamp.org/news/learn-dynamic-programming-through-dynamic-visuals/",
+        "group":  "freeCodeCamp",
+        "category":  "Career & Learning",
+        "title":  "Learn Dynamic Programming Through Dynamic Visuals",
+        "snippet":  "A visual-first dynamic programming course from ex-Google engineer Sheldon that teaches you to recognise the patterns connecting problems, broken down into six fundamental patterns with Python code, instead of memorising hundreds of problems.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1769019975864/3c8b83cc-8602-4c4c-9476-6c8c1db3227d.jpeg",
+        "tags":  [
+            "dynamic-programming",
+            "algorithms",
+            "python",
+            "interviews"
+        ],
+        "addedAt":  "2026-12-26T15:22:32.657Z"
+    },
+    {
+        "id":  "post-8f3e0268",
+        "url":  "https://www.freecodecamp.org/news/build-a-full-stack-movie-streaming-app-with-go-react-mongodb-openai/",
+        "group":  "freeCodeCamp",
+        "category":  "Web & Frontend",
+        "title":  "Build a Full Stack Movie Streaming App with Go, React, MongoDB, OpenAI",
+        "snippet":  "A full-stack course by Gavin Lon on building MagicStream, a production-ready movie streaming app with AI-powered recommendations, using a Go and Gin-Gonic API, a React frontend and MongoDB.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1759352344795/21e9357b-d611-4223-a1f3-704960eae165.jpeg",
+        "tags":  [
+            "go",
+            "react",
+            "mongodb",
+            "openai",
+            "full-stack"
+        ],
+        "addedAt":  "2026-12-26T15:22:32.657Z"
+    },
+    {
+        "id":  "post-53b50e96",
+        "url":  "https://www.freecodecamp.org/news/timescaledb-course-postgresql-for-time-series-data/",
+        "group":  "freeCodeCamp",
+        "category":  "Backend & Databases",
+        "title":  "TimescaleDB Course – PostgreSQL for Time-Series Data",
+        "snippet":  "A hands-on course on turning PostgreSQL into an optimised time-series database with TimescaleDB, covering hypertables and chunk management, columnar storage and compression, faster queries and smaller storage.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/7f80f393-8745-47c8-b5ad-03cceb530a1f.jpg",
+        "tags":  [
+            "timescaledb",
+            "postgresql",
+            "time-series",
+            "databases"
+        ],
+        "addedAt":  "2026-12-26T15:22:32.657Z"
+    },
+    {
+        "id":  "post-6b20cd30",
+        "url":  "https://www.freecodecamp.org/news/learn-elasticsearch-with-a-comprehensive-beginner-friendly-course/",
+        "group":  "freeCodeCamp",
+        "category":  "Backend & Databases",
+        "title":  "Learn Elasticsearch with a Comprehensive Beginner-Friendly Course",
+        "snippet":  "A beginner course from 3CodeCampers on Elasticsearch from the ground up: index management, document storage, text analysis and search, then advanced topics such as semantic search and embeddings.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1734016608619/82574380-c09a-4442-97b0-3e707a1675d2.jpeg",
+        "tags":  [
+            "elasticsearch",
+            "search",
+            "databases"
+        ],
+        "addedAt":  "2026-12-26T15:22:32.657Z"
+    },
+    {
+        "id":  "post-5f9163c6",
+        "url":  "https://www.freecodecamp.org/news/build-autonomous-agent-in-python-using-claude/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "How to Build an Autonomous OSINT Agent in Python Using Claude's Tool Use API",
+        "snippet":  "Set up OpenOSINT, an open-source Python OSINT framework built around an AI agent: how Claude's tool use API works, running autonomous investigations from a REPL or CLI, and exposing the tools to Claude Code or Claude Desktop through an MCP server.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/5890d77b-0678-4c68-a9c3-2304fb2a02ad.png",
+        "tags":  [
+            "ai-agents",
+            "claude",
+            "python",
+            "osint",
+            "mcp"
+        ],
+        "addedAt":  "2026-12-26T15:22:32.657Z"
+    },
+    {
+        "id":  "post-ed71019a",
+        "url":  "https://www.freecodecamp.org/news/gdpr-article-32-for-software-engineers-technical-controls-implementations-and-auditor-questions/",
+        "group":  "freeCodeCamp",
+        "category":  "Security",
+        "title":  "GDPR Article 32 for Software Engineers: Technical Controls, Implementations, and Auditor Questions",
+        "snippet":  "A practical guide to the nine technical controls that satisfy GDPR Article 32, with the code and commands for each, and the questions a GDPR auditor is likely to ask.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c73c68e8-7485-4993-a21f-84653ba29a10.png",
+        "tags":  [
+            "gdpr",
+            "security",
+            "compliance",
+            "privacy"
+        ],
+        "addedAt":  "2026-12-26T15:22:32.657Z"
+    },
+    {
+        "id":  "post-e50019be",
+        "url":  "https://www.freecodecamp.org/news/how-orms-still-let-sql-injection-through-and-how-to-close-the-gaps/",
+        "group":  "freeCodeCamp",
+        "category":  "Security",
+        "title":  "How ORMs Still Let SQL Injection Through (and How to Close the Gaps)",
+        "snippet":  "ORMs like Sequelize, Prisma, TypeORM and Knex parameterise the queries they build, but SQL injection can still slip in through raw queries and dynamic sort columns. This article walks through four such patterns and how to close each one.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/9e1f15e5-de00-4533-8349-70620154f7ef.png",
+        "tags":  [
+            "sql-injection",
+            "security",
+            "orm",
+            "nodejs"
+        ],
+        "addedAt":  "2026-12-26T15:22:32.657Z"
     }
 ]
