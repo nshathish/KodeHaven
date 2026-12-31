@@ -715,3 +715,31 @@ input {
   outline: 2px solid var(--accent-2);
   outline-offset: 2px;
 }
+
+/* Visitor counter */
+.visit-counter,
+.hero p.visit-counter {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.visit-counter[hidden],
+.hero p.visit-counter[hidden] {
+  display: none;
+}
+
+.visit-counter svg {
+  width: 1rem;
+  height: 1rem;
+  color: var(--accent-2);
+  flex: 0 0 auto;
+}
+
+.article .visit-counter {
+  margin: 0.75rem 0 1.5rem;
+}

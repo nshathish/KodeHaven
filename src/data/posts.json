@@ -2813,5 +2813,133 @@
             "nodejs"
         ],
         "addedAt":  "2026-12-26T15:22:32.657Z"
+    },
+    {
+        "id":  "post-f8327d4c",
+        "url":  "https://www.freecodecamp.org/news/build-an-ai-resume-screening-tool-with-next-js-supabase-and-typesafe-jev/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "How to Build an AI Résumé Screening Tool with Next.js, Supabase, and TypeSafe Jev",
+        "snippet":  "Build an AI tool with Next.js, Supabase and TypeSafe Jev that helps triage hundreds of engineering résumés, treating screening as a decision problem rather than a text generation task.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8a1735b1-52f1-42d9-b3f9-afb097277200.png",
+        "tags":  [
+            "nextjs",
+            "supabase",
+            "ai",
+            "typescript"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
+    },
+    {
+        "id":  "post-78bccc03",
+        "url":  "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "How TypeScript 7.1 Makes Coding Agents Smarter",
+        "snippet":  "Explore the programmatic compiler APIs in TypeScript 7.1 and use snapshots and layered file systems to validate a coding agent's proposed changes in memory before it modifies source files.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3b9f2173-ee5c-4128-8105-317bacedbea9.png",
+        "tags":  [
+            "typescript",
+            "ai-coding",
+            "ai-agents"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
+    },
+    {
+        "id":  "post-6179c2c7",
+        "url":  "https://www.freecodecamp.org/news/build-an-ai-support-system-that-automatically-routes-bugs-to-github/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "How to Build an AI Support System That Automatically Routes Bugs to GitHub with Next.js and Jev",
+        "snippet":  "Build IssueRelay, a support widget for React websites that saves feedback, classifies it with AI, and turns confirmed bugs into GitHub issues with the visitor's private details removed.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/13431986-02ba-4353-8fa7-793542e0e03f.png",
+        "tags":  [
+            "nextjs",
+            "github",
+            "automation",
+            "ai"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
+    },
+    {
+        "id":  "post-16c9ae6a",
+        "url":  "https://www.freecodecamp.org/news/openclaw-full-tutorial-for-beginners/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "OpenClaw Full Tutorial for Beginners",
+        "snippet":  "A beginner course on OpenClaw, a local autonomous agent for automating tasks through WhatsApp, Telegram and Discord, covering installation, AI models, persistent memory, skills and Docker sandboxing.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1770310153117/f090efe2-ee69-44b6-890d-9158c914c389.jpeg",
+        "tags":  [
+            "openclaw",
+            "ai-agents",
+            "automation",
+            "docker"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
+    },
+    {
+        "id":  "post-585a917c",
+        "url":  "https://www.freecodecamp.org/news/how-to-automate-pdf-data-extraction-using-python/",
+        "group":  "freeCodeCamp",
+        "category":  "Automation",
+        "title":  "How to Automate PDF Data Extraction Using Python",
+        "snippet":  "Use Python to automate PDF processing: extract text, identify tables, clean inconsistent formatting, and export structured data to Excel or CSV.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/85626e6c-7433-4914-b094-19d784845d82.png",
+        "tags":  [
+            "python",
+            "pdf",
+            "automation",
+            "data-extraction"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
+    },
+    {
+        "id":  "post-c53ec2cd",
+        "url":  "https://www.freecodecamp.org/news/how-to-use-lazygit-to-improve-your-git-workflow/",
+        "group":  "freeCodeCamp",
+        "category":  "DevOps & Cloud",
+        "title":  "How to Use Lazygit to Improve Your Git Workflow",
+        "snippet":  "Learn to install Lazygit, an open-source terminal UI for Git, and use its keyboard shortcuts to commit, push, pull and manage branches.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1744293114488/5332db88-bff6-4aef-91eb-3423f3b95e1a.png",
+        "tags":  [
+            "lazygit",
+            "git",
+            "cli",
+            "productivity"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
+    },
+    {
+        "id":  "post-118a68bc",
+        "url":  "https://www.freecodecamp.org/news/build-your-own-ai-agent/",
+        "group":  "freeCodeCamp",
+        "category":  "AI Agents",
+        "title":  "Build Your Own AI Agent",
+        "snippet":  "A two-hour course by Ania Kubow on building and deploying an AI-powered Slack bot with Node.js, Express, Slack Bolt, OpenAI GPT-4 and PostgreSQL on Render.",
+        "image":  "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/28dae36b-be5a-427b-b7af-b30eb7b4f82e.jpg",
+        "tags":  [
+            "ai-agents",
+            "nodejs",
+            "slack",
+            "openai",
+            "postgresql"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
+    },
+    {
+        "id":  "post-2065b48c",
+        "url":  "https://www.freecodecamp.org/news/aws-solutions-architect-professional-sap-c02-certification-course/",
+        "group":  "freeCodeCamp",
+        "category":  "Career & Learning",
+        "title":  "AWS Solutions Architect Professional (SAP-C02) Certification Course",
+        "snippet":  "A comprehensive course by Andrew Brown of ExamPro for preparing for the AWS Certified Solutions Architect – Professional (SAP-C02) exam, covering AWS services and architectural best practices.",
+        "image":  "https://cdn.hashnode.com/res/hashnode/image/upload/v1734624111613/72a048e5-3ba2-4c95-b553-086c9110c5d3.png",
+        "tags":  [
+            "aws",
+            "certifications",
+            "cloud",
+            "architecture"
+        ],
+        "addedAt":  "2026-12-31T10:12:40.988Z"
     }
 ]

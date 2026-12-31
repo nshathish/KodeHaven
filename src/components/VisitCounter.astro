@@ -1,0 +1,43 @@
+<p class="visit-counter" id="visit-counter" hidden title="Each browser is counted once every 24 hours">
+  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+    <path d="M1.75 10S4.75 4.75 10 4.75 18.25 10 18.25 10 15.25 15.25 10 15.25 1.75 10 1.75 10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+    <circle cx="10" cy="10" r="2.25" stroke="currentColor" stroke-width="1.5"></circle>
+  </svg>
+  <span id="visit-counter-text"></span>
+</p>
+
+<script is:inline>
+  (function () {
+    var counter = document.getElementById('visit-counter');
+    var text = document.getElementById('visit-counter-text');
+    if (!counter || !text) return;
+
+    function load() {
+      fetch('/api/visits', {
+        method: 'POST',
+        credentials: 'same-origin',
+        cache: 'no-store',
+        headers: { Accept: 'application/json' }
+      })
+        .then(function (response) {
+          if (!response.ok) throw new Error('Visitor count unavailable');
+          return response.json();
+        })
+        .then(function (data) {
+          var count = data && data.count;
+          if (!Number.isSafeInteger(count) || count < 0) throw new Error('Invalid visitor count');
+          text.textContent = new Intl.NumberFormat('en-GB').format(count) + (count === 1 ? ' visitor' : ' visitors');
+          counter.hidden = false;
+        })
+        .catch(function () {
+          counter.hidden = true;
+        });
+    }
+
+    if (document.prerendering) {
+      document.addEventListener('prerenderingchange', load, { once: true });
+    } else {
+      load();
+    }
+  })();
+</script>
