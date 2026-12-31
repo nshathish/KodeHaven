@@ -122,6 +122,12 @@ const origins = [...originCounts.entries()]
     </section>
   </aside>
   <div class="main">
+  <script is:inline>
+    document.documentElement.classList.add('feed-loading');
+    window.khFeedTimeout = setTimeout(function () {
+      document.documentElement.classList.remove('feed-loading');
+    }, 3000);
+  </script>
   <section class="grid" id="feed" aria-live="polite" tabindex="-1">
     {allPosts.map((post, index) => (
       <Card
