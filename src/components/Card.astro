@@ -10,9 +10,10 @@ interface Props {
   tags?: string[];
   addedAt: string;
   origin?: string;
+  initiallyHidden?: boolean;
 }
 
-const { id, url, group, category, title, snippet, image, tags = [], addedAt, origin = group } = Astro.props;
+const { id, url, group, category, title, snippet, image, tags = [], addedAt, origin = group, initiallyHidden = false } = Astro.props;
 
 const hasImage = Boolean(image && String(image).trim());
 const letter = (group || category || 'P').trim().charAt(0).toUpperCase();
@@ -31,7 +32,7 @@ const addedLabel = Number.isNaN(addedDate.getTime())
 ---
 
 <article
-  class="card"
+  class:list={['card', { 'is-hidden': initiallyHidden }]}
   data-id={id}
   data-category={category}
   data-origin={origin}

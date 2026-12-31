@@ -1,6 +1,5 @@
 ---
 import Layout from './Layout.astro';
-import VisitCounter from '../components/VisitCounter.astro';
 
 interface Frontmatter {
   title: string;
@@ -74,7 +73,6 @@ const dateTime = pub && !Number.isNaN(pub.getTime()) ? pub.toISOString() : fm.pu
         </ul>
       )}
     </div>
-    <VisitCounter />
     {hero && (
       <figure class="article__hero">
         <img src={hero} alt={heroAlt} />

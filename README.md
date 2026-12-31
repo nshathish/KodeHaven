@@ -81,6 +81,8 @@ You can also run it as `npm run add-post -- <url> --category ...`.
 
 ## How the feed works
 
+- **Pages** show 18 posts at a time. Use the controls below the feed to move between pages; changing a filter or the search returns to page 1.
+
 - **Category tabs** at the top (with counts) show All, plus one tab per category.
 - **Tag chips** let you narrow the grid. Multiple tags are combined (a card must have all selected tags).
 - **Search** filters by title, snippet, group, category, and tags, in the browser. No server is required for filtering.
@@ -90,7 +92,7 @@ Facebook sometimes blocks preview images when they are loaded from localhost. Ca
 
 ## Visitor counter
 
-The site shows a site-wide visitor count below the homepage description and on individual blog articles. `functions/api/visits.js` is a Cloudflare Pages Function that stores the total in the key `total` of a KV namespace bound as `VISITS`. GET reads the count, and POST counts each browser once every 24 hours using the `kh_visit` cookie. Obvious bots are not counted.
+The site shows a site-wide visitor count in the footer of the homepage and individual blog articles. `functions/api/visits.js` is a Cloudflare Pages Function that stores the total in the key `total` of a KV namespace bound as `VISITS`. GET reads the count, and POST counts each browser once every 24 hours using the `kh_visit` cookie. Obvious bots are not counted.
 
 KV increments are not atomic, so simultaneous visits can rarely cause a lost count. This is acceptable for this site.
 
