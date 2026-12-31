@@ -83,8 +83,8 @@ You can also run it as `npm run add-post -- <url> --category ...`.
 
 - **Pages** show 18 posts at a time. Use the controls below the feed to move between pages; changing a filter or the search returns to page 1.
 
-- **Category tabs** at the top (with counts) show All, plus one tab per category.
-- **Tag chips** let you narrow the grid. Multiple tags are combined (a card must have all selected tags).
+- **Sidebar menus** on the left list categories and origins with their counts.
+- **Popular tags** show the 12 most-used tags. Search all tags in the sidebar to find less common ones. Multiple tags are combined (a card must have all selected tags).
 - **Search** filters by title, snippet, group, category, and tags, in the browser. No server is required for filtering.
 - **Open post** opens the original Facebook URL in a new tab.
 

@@ -28,7 +28,8 @@ for (const post of allPosts) {
 
 const categories = [...categoryCounts.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-// Only origins with more than 5 posts get a pill.
+const POPULAR_TAG_COUNT = 12;
+// Only origins with more than 5 posts appear in the origin menu.
 const ORIGIN_MIN_POSTS = 5;
 const origins = [...originCounts.entries()]
   .filter(([, count]) => count > ORIGIN_MIN_POSTS)
@@ -58,51 +59,67 @@ const origins = [...originCounts.entries()]
     </p>
   </section>
 
-  <div class="toolbar">
-    <div class="tabs" role="tablist" aria-label="Filter by category">
-      <button class="tab is-active" type="button" data-category="all" aria-pressed="true">
-        All <span class="count">{allPosts.length}</span>
-      </button>
-      {categories.map(([name, count]) => (
-        <button class="tab" type="button" data-category={name} aria-pressed="false">
-          {name} <span class="count">{count}</span>
-        </button>
-      ))}
-    </div>
+  <div class="layout layout--filters">
+  <aside class="sidebar" aria-label="Filter posts">
+    <section class="sidebar__section">
+      <h2 class="sidebar__title" id="category-label">Categories</h2>
+      <ul class="sidebar__menu" aria-labelledby="category-label">
+        <li>
+          <button class="tab sidebar__link is-active" type="button" data-category="all" aria-pressed="true">
+            <span>All categories</span> <span class="count">{allPosts.length}</span>
+          </button>
+        </li>
+        {categories.map(([name, count]) => (
+          <li>
+            <button class="tab sidebar__link" type="button" data-category={name} aria-pressed="false">
+              <span>{name}</span> <span class="count">{count}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
 
     {origins.length > 0 && (
-      <div class="origin-row">
-        <span class="origin-row__label" id="origin-label">Origin</span>
-        <div class="tabs tabs--origin" role="group" aria-labelledby="origin-label">
-          <button class="tab tab--origin is-active" type="button" data-origin="all" aria-pressed="true">
-            All <span class="count">{allPosts.length}</span>
-          </button>
-          {origins.map(([name, count]) => (
-            <button class="tab tab--origin" type="button" data-origin={name} aria-pressed="false">
-              {name} <span class="count">{count}</span>
+      <section class="sidebar__section">
+        <h2 class="sidebar__title" id="origin-label">Origin</h2>
+        <ul class="sidebar__menu" aria-labelledby="origin-label">
+          <li>
+            <button class="tab tab--origin sidebar__link is-active" type="button" data-origin="all" aria-pressed="true">
+              <span>All origins</span> <span class="count">{allPosts.length}</span>
             </button>
+          </li>
+          {origins.map(([name, count]) => (
+            <li>
+              <button class="tab tab--origin sidebar__link" type="button" data-origin={name} aria-pressed="false">
+                <span>{name}</span> <span class="count">{count}</span>
+              </button>
+            </li>
           ))}
-        </div>
-      </div>
+        </ul>
+      </section>
     )}
-  </div>
 
-  <div class="layout">
-  <aside class="sidebar" aria-label="Filter by tag">
+    <section class="sidebar__section sidebar__tags">
     <div class="sidebar__head">
-      <h2 class="sidebar__title">Tags</h2>
+      <h2 class="sidebar__title">Popular tags</h2>
       <button class="sidebar__clear" type="button" id="clear-tags" hidden>Clear</button>
     </div>
-    <input class="sidebar__filter" id="tag-filter" type="search" placeholder="Filter tags…" autocomplete="off" />
-    <ul class="tag-list">
-      {tags.map(([name, count]) => (
-        <li>
-          <button class="chip tag-item" type="button" data-tag={name} aria-pressed="false">
+    <label class="visually-hidden" for="tag-filter">Search all tags</label>
+    <input class="sidebar__filter" id="tag-filter" type="search" placeholder="Search all tags…" autocomplete="off" aria-controls="tag-list" />
+    <ul class="tag-list" id="tag-list">
+      {tags.map(([name, count], position) => (
+        <li hidden={position >= POPULAR_TAG_COUNT}>
+          <button class="chip tag-item" type="button" data-tag={name} data-popular={position < POPULAR_TAG_COUNT ? 'true' : 'false'} aria-pressed="false" title={'#' + name}>
             <span class="tag-item__name">#{name}</span> <span class="count">{count}</span>
           </button>
         </li>
       ))}
     </ul>
+    <p class="sidebar__hint" id="tag-empty" role="status" hidden>No matching tags.</p>
+    {tags.length > POPULAR_TAG_COUNT && (
+      <p class="sidebar__hint">Search to find any of the {tags.length} tags.</p>
+    )}
+    </section>
   </aside>
   <div class="main">
   <section class="grid" id="feed" aria-live="polite" tabindex="-1">
