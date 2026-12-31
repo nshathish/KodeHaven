@@ -81,6 +81,8 @@ You can also run it as `npm run add-post -- <url> --category ...`.
 
 ## How the feed works
 
+- **Random order**: the posts are shuffled each time the homepage loads. The order stays the same while filtering, searching, and moving between pages.
+
 - **Pages** show 18 posts at a time. Use the controls below the feed to move between pages; changing a filter or the search returns to page 1.
 
 - **Sidebar menus** on the left list categories and origins with their counts.

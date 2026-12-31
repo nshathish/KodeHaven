@@ -977,3 +977,6 @@ main.page {
     font-size: 0.78rem;
   }
 }
+
+/* Hide the feed until its random order is ready */
+html.feed-loading #feed { visibility: hidden; }

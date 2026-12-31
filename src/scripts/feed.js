@@ -13,6 +13,13 @@ export function initFeed() {
   const cards = [...document.querySelectorAll('.card')];
   const empty = document.querySelector('#empty');
   const feed = document.querySelector('#feed');
+
+  // Shuffle once per full page load; filtering and paging reuse this order.
+  for (let i = cards.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [cards[i], cards[j]] = [cards[j], cards[i]];
+  }
+  if (feed) feed.append(...cards);
   const pagination = document.querySelector('#pagination');
   const previous = document.querySelector('#pagination-prev');
   const next = document.querySelector('#pagination-next');
@@ -221,4 +228,6 @@ export function initFeed() {
 
   apply();
   writePageToUrl();
+  clearTimeout(window.khFeedTimeout);
+  document.documentElement.classList.remove('feed-loading');
 }
