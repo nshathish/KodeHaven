@@ -183,13 +183,24 @@ export function initFeed() {
     syncClear();
     applyFilters();
   });
-  tagFilter?.addEventListener('input', () => {
-    const q = (tagFilter.value || '').trim().toLowerCase();
+  const tagEmpty = document.querySelector('#tag-empty');
+  function renderTags() {
+    const q = (tagFilter?.value || '').trim().toLowerCase().replace(/^#/, '');
+    let matches = 0;
     for (const chip of chips) {
+      const tag = chip.dataset.tag || '';
+      const selected = state.tags.has(tag);
+      const match = q ? tag.toLowerCase().includes(q) : chip.dataset.popular === 'true';
+      if (match) matches += 1;
       const li = chip.closest('li') || chip;
-      li.hidden = !!q && !(chip.dataset.tag || '').toLowerCase().includes(q);
+      li.hidden = !(match || selected);
     }
-  });
+    if (tagEmpty) tagEmpty.hidden = !q || matches > 0;
+  }
+  tagFilter?.addEventListener('input', renderTags);
+  chips.forEach((chip) => chip.addEventListener('click', renderTags));
+  clearTags?.addEventListener('click', renderTags);
+  renderTags();
 
   search?.addEventListener('input', () => {
     state.query = search.value || '';
