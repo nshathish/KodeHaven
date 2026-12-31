@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import VisitCounter from '../components/VisitCounter.astro';
 
 interface Props {
   title?: string;
@@ -52,5 +53,11 @@ const {
     <main class="page">
       <slot />
     </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>© {new Date().getFullYear()} Kode Haven</p>
+        <VisitCounter />
+      </div>
+    </footer>
   </body>
 </html>

@@ -1,7 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
-import VisitCounter from '../components/VisitCounter.astro';
 import posts from '../data/posts.json';
 import { originOf } from '../lib/origin.mjs';
 
@@ -57,7 +56,6 @@ const origins = [...originCounts.entries()]
     <p>
       A curated collection of software engineering articles, tutorials, and deep dives across AI, cloud, .NET, and modern web development.
     </p>
-    <VisitCounter />
   </section>
 
   <div class="toolbar">
@@ -107,8 +105,8 @@ const origins = [...originCounts.entries()]
     </ul>
   </aside>
   <div class="main">
-  <section class="grid" id="feed" aria-live="polite">
-    {allPosts.map((post) => (
+  <section class="grid" id="feed" aria-live="polite" tabindex="-1">
+    {allPosts.map((post, index) => (
       <Card
         id={post.id}
         url={post.url}
@@ -120,9 +118,16 @@ const origins = [...originCounts.entries()]
         tags={post.tags}
         addedAt={post.addedAt}
         origin={originOf(post)}
+        initiallyHidden={index >= 18}
       />
     ))}
   </section>
+
+  <nav class="pagination" id="pagination" aria-label="Feed pages" hidden>
+    <button class="pagination__button" type="button" id="pagination-prev" disabled>Previous</button>
+    <div class="pagination__pages" id="pagination-pages"></div>
+    <button class="pagination__button" type="button" id="pagination-next">Next</button>
+  </nav>
 
   <div class="empty" id="empty">
     <h2>No posts match</h2>
