@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
+import VisitCounter from '../components/VisitCounter.astro';
 import posts from '../data/posts.json';
 import { originOf } from '../lib/origin.mjs';
 
@@ -56,6 +57,7 @@ const origins = [...originCounts.entries()]
     <p>
       A curated collection of software engineering articles, tutorials, and deep dives across AI, cloud, .NET, and modern web development.
     </p>
+    <VisitCounter />
   </section>
 
   <div class="toolbar">

@@ -2,7 +2,7 @@
 
 A local [Astro](https://astro.build) site that turns Facebook group post links into a [daily.dev](https://daily.dev)-style card feed. Cards are grouped by category, and you can filter by tag or search on the page.
 
-This project is portable: copy the folder to your PC, install dependencies, and run it. There is no database and no login.
+This project is portable: copy the folder to your PC, install dependencies, and run it. There is no login.
 
 ## Requirements
 
@@ -88,6 +88,23 @@ You can also run it as `npm run add-post -- <url> --category ...`.
 
 Facebook sometimes blocks preview images when they are loaded from localhost. Cards without an image, or whose image fails to load, show a simple letter fallback instead.
 
+## Visitor counter
+
+The site shows a site-wide visitor count below the homepage description and on individual blog articles. `functions/api/visits.js` is a Cloudflare Pages Function that stores the total in the key `total` of a KV namespace bound as `VISITS`. GET reads the count, and POST counts each browser once every 24 hours using the `kh_visit` cookie. Obvious bots are not counted.
+
+KV increments are not atomic, so simultaneous visits can rarely cause a lost count. This is acceptable for this site.
+
+Configure the binding in the Cloudflare dashboard rather than in a Wrangler configuration file, so the existing dashboard settings remain in control:
+
+1. In the Cloudflare dashboard, open **Workers KV** (under **Storage & databases**) and create a namespace, for example `kode-haven-visits`. Optionally create a second namespace, `kode-haven-visits-preview`, to keep preview visits separate.
+2. Go to **Workers & Pages**, select the **kode-haven** Pages project, and open **Settings > Bindings > Add > KV namespace**.
+3. For **Production**, set the variable name to `VISITS` and select the production namespace. Save.
+4. Repeat for **Preview**, using the same variable name `VISITS`. Use the preview namespace if you created one.
+5. Save the bindings and redeploy the project. Either retry the latest deployment under **Deployments** or push a new commit.
+6. Open `https://kode-haven.pages.dev/api/visits` to check that it returns JSON such as `{"count":0}` (GET does not increase the count).
+
+The counter stays hidden during `astro dev` and `astro preview`, which don't run Pages Functions, and whenever the counter is unavailable.
+
 ## Project layout
 
 ```
@@ -98,6 +115,7 @@ KodeHaven/
   src/pages/index.astro
   src/components/Card.astro
   src/styles/global.css
+  functions/api/visits.js  ← Cloudflare Pages visitor counter
   scripts/add-post.mjs
   public/                  ← static images and the favicon
 ```
